@@ -1,0 +1,879 @@
+<!DOCTYPE html><html lang="tg"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Саҳифаи 3 — Интихоби устод (Мобилӣ)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0F766E',
+        'light-primary': '#005C55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F766E',
+        'light-on-primary-container': '#A3FAEF',
+        'light-secondary': '#466460',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5E6E1',
+        'light-on-secondary-container': '#4A6864',
+        'light-tertiary': '#7F4025',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#9C573A',
+        'light-on-tertiary-container': '#FFE5DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEFED',
+        'light-surface-container-high': '#E5E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BDC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#80D5CB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#80D5CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0F766E',
+        'dark-on-primary-container': '#A3FAEF',
+        'dark-secondary': '#ACCDC8',
+        'dark-on-secondary': '#173532',
+        'dark-secondary-container': '#304E4B',
+        'dark-on-secondary-container': '#9EBFBA',
+        'dark-tertiary': '#FFB598',
+        'dark-on-tertiary': '#552007',
+        'dark-tertiary-container': '#9C573A',
+        'dark-on-tertiary-container': '#FFE5DB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3E4947',
+        'dark-on-surface-variant': '#BDC9C6',
+        'dark-outline': '#889391',
+        'dark-outline-variant': '#3E4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#006A63',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+        'flag-hover': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'flag-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'flag-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    .orbit-stage {
+      background: radial-gradient(circle at 50% 48%, #FFFFFF 0%, #F7FAF8 60%, #E7EFEA 100%);
+    }
+
+    .orbit-arena {
+      position: relative;
+      width: 344px;
+      height: 230px;
+      perspective: 900px;
+      cursor: grab;
+      user-select: none;
+    }
+
+    .orbit-arena:active {
+      cursor: grabbing;
+    }
+
+    .ring-ground-shadow {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 300px;
+      height: 300px;
+      margin-left: -150px;
+      margin-top: -130px;
+      border-radius: 9999px;
+      transform: rotateX(62deg);
+      background: radial-gradient(ellipse at center, rgba(15, 23, 66, 0.16) 0%, rgba(15, 23, 66, 0.06) 52%, rgba(15, 23, 66, 0) 74%);
+      filter: blur(9px);
+      pointer-events: none;
+    }
+
+    .orbit-node {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 34px;
+      height: 34px;
+      margin-left: -17px;
+      margin-top: -17px;
+      will-change: transform;
+      cursor: pointer;
+    }
+
+    .orb-cast-shadow {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 28px;
+      height: 10px;
+      margin-left: -14px;
+      margin-top: -5px;
+      border-radius: 9999px;
+      background: radial-gradient(ellipse at center, rgba(15, 23, 66, 0.34) 0%, rgba(15, 23, 66, 0.14) 55%, rgba(15, 23, 66, 0) 78%);
+      filter: blur(4px);
+      will-change: transform, opacity;
+      pointer-events: none;
+    }
+
+    .ai-orb {
+      filter: drop-shadow(0 10px 14px rgba(15, 23, 66, 0.28));
+    }
+
+    @keyframes satOrbit {
+      0%, 100% { transform: rotate(-10deg); }
+      50% { transform: rotate(10deg); }
+    }
+    .mascot-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: satOrbit 4.2s ease-in-out infinite;
+    }
+    @keyframes microBubble {
+      0%, 100% { transform: translateY(0px) scale(0.92); opacity: 0.75; }
+      50% { transform: translateY(-2.5px) scale(1.12); opacity: 1; }
+    }
+    .micro-bubble {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: microBubble 2.8s ease-in-out infinite;
+    }
+
+    @keyframes orbSpin     { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    @keyframes orbPulse    { 0%, 100% { transform: scale(0.88); opacity: 0.88; } 50% { transform: scale(1.16); opacity: 1; } }
+    @keyframes orbBounce   { 0%, 100% { transform: translateY(2px); } 50% { transform: translateY(-4px); } }
+    @keyframes orbSwing    { 0%, 100% { transform: rotate(-16deg); } 50% { transform: rotate(16deg); } }
+    @keyframes orbFlip     { 0% { transform: rotateY(0deg); } 100% { transform: rotateY(360deg); } }
+    @keyframes orbWobble   { 0%, 100% { transform: rotate(0deg) scale(1); } 25% { transform: rotate(-12deg) scale(1.1); } 75% { transform: rotate(12deg) scale(1.1); } }
+    @keyframes orbFloat    { 0%, 100% { transform: translate(0, 2px); } 50% { transform: translate(2px, -3px); } }
+    @keyframes orbTwinkle  { 0%, 100% { transform: scale(0.9) rotate(-8deg); opacity: 0.82; } 50% { transform: scale(1.18) rotate(8deg); opacity: 1; } }
+    @keyframes orbTilt     { 0%, 100% { transform: skewX(-7deg); } 50% { transform: skewX(7deg); } }
+
+    .anim-spin    { animation: orbSpin 3.6s linear infinite; }
+    .anim-pulse   { animation: orbPulse 1.6s ease-in-out infinite; }
+    .anim-bounce  { animation: orbBounce 1.3s ease-in-out infinite; }
+    .anim-swing   { animation: orbSwing 1.8s ease-in-out infinite; }
+    .anim-flip    { animation: orbFlip 2.8s ease-in-out infinite; }
+    .anim-wobble  { animation: orbWobble 1.9s ease-in-out infinite; }
+    .anim-float   { animation: orbFloat 2.1s ease-in-out infinite; }
+    .anim-twinkle { animation: orbTwinkle 1.5s ease-in-out infinite; }
+    .anim-tilt    { animation: orbTilt 2.0s ease-in-out infinite; }
+
+    @keyframes eyeBlink9117 {
+      0%, 96.8%, 100% { transform: scaleY(0); opacity: 0; }
+      98.2% { transform: scaleY(1); opacity: 0.92; }
+    }
+    @keyframes mouthTalk {
+      0%, 100% { transform: translate(-50%, -50%) scaleY(0.25) scaleX(0.95); opacity: 0.15; }
+      35% { transform: translate(-50%, -50%) scaleY(1.15) scaleX(1.05); opacity: 0.85; }
+      65% { transform: translate(-50%, -50%) scaleY(0.65) scaleX(1); opacity: 0.6; }
+    }
+    .eye-lid {
+      position: absolute;
+      top: 43%;
+      width: 13%;
+      height: 7%;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #CBD5E1 0%, #94A3B8 100%);
+      transform-origin: top center;
+      transform: scaleY(0);
+      opacity: 0;
+      animation: eyeBlink9117 9.117s linear infinite;
+      pointer-events: none;
+    }
+    .eye-lid-left { left: 32%; }
+    .eye-lid-right { left: 54%; }
+    .mouth-speak-overlay {
+      position: absolute;
+      left: 50%;
+      top: 63.5%;
+      width: 16%;
+      height: 7.5%;
+      border-radius: 9999px;
+      background: radial-gradient(ellipse at center, #0F172A 35%, #F472B6 95%);
+      transform: translate(-50%, -50%) scaleY(0.2);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .is-speaking .mouth-speak-overlay {
+      animation: mouthTalk 0.28s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-3">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Бозгашт ба сатҳи забон" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </button>
+          <div class="min-w-0">
+            <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">7 Устоди Зебо</h1>
+          </div>
+        </div>
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Қадами 3 · 7</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Floating 7 AI Mascot Teachers Stage Card -->
+      <section aria-labelledby="orbit-stage-title">
+        <article data-component-id="card-orbit-stage" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col">
+          <div class="px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="orbit-stage-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">7 Устоди AI (3 Мард · 4 Зан)</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Устоди дилхоҳро интихоб кунед</p>
+            </div>
+            <button id="toggle-orbit-btn" type="button" onclick="toggleOrbit()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container transition-colors duration-state-change shrink-0">
+              <span id="orbit-icon" class="material-symbols-outlined text-[16px]" aria-hidden="true">pause</span>
+              <span id="orbit-label" data-design-text-token="label-sm" class="font-label text-label-sm">Таваққуф</span>
+            </button>
+          </div>
+
+          <!-- Floating 3D Ring Viewport -->
+          <div class="orbit-stage py-6 px-gutter-sm flex flex-col items-center justify-center gap-5">
+            <div class="orbit-arena" id="orbit-arena">
+              <div class="ring-ground-shadow"></div>
+              <div id="orbit-shadows-layer" class="absolute inset-0 pointer-events-none"></div>
+
+              <!-- 18 Appearances of 1 AI Teacher floating in the air -->
+              <div id="orbit-nodes-layer" class="absolute inset-0"></div>
+            </div>
+
+            <!-- Live Speech Bubble -->
+            <div id="mentor-speech-bubble" class="w-full px-3 py-2 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="material-symbols-outlined text-light-primary text-[18px] shrink-0" aria-hidden="true">graphic_eq</span>
+                <p id="speech-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface truncate">«Салом! Ман устоди шумо ҳастам.»</p>
+              </div>
+              <button type="button" onclick="speakMentor(selectedId)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary text-[12px] font-label shrink-0">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">volume_up</span>
+                <span>Сухан</span>
+              </button>
+            </div>
+
+            <!-- Control Dock -->
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant">
+              <button type="button" onclick="stepMentor(-1)" aria-label="Намуди қаблӣ" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+              </button>
+              <span id="dock-counter" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums px-2">01 / 07</span>
+              <button type="button" onclick="stepMentor(1)" aria-label="Устоди навбатӣ" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Selected Teacher Card -->
+      <section aria-labelledby="selected-mentor-heading">
+        <article data-component-id="card-active-mentor" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-primary rounded-xl p-gutter-md flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-3 min-w-0">
+              <div id="selected-mentor-badge" class="ai-orb relative w-12 h-12 flex items-center justify-center shrink-0"></div>
+              <div class="min-w-0">
+                <p id="selected-mentor-heading" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Устоди фаъол</p>
+                <h3 id="selected-mentor-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface truncate">Устод Амир</h3>
+                <p id="selected-mentor-sub" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant truncate">Устоди AI · Мард #01</p>
+              </div>
+            </div>
+            <button type="button" onclick="speakMentor(selectedId)" aria-label="Шунидани сухани устод" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">volume_up</span>
+            </button>
+          </div>
+          <p id="selected-mentor-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface bg-light-surface-container-low rounded-lg px-3 py-2.5 text-pretty"></p>
+
+          <!-- Custom Teacher Name Input -->
+          <div class="pt-2 border-t border-light-outline-variant flex flex-col gap-1.5">
+            <label for="teacher-name-input" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ба устод ном гузоред</label>
+            <input id="teacher-name-input" type="text" value maxlength="24" oninput="setTeacherName(this.value)" onkeydown="if(event.key===&#39;Enter&#39;){speakMentor(selectedId);}" placeholder="Номи дилхоҳро нависед..." class="w-full px-3 py-2 rounded-lg border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:outline-none">
+          </div>
+
+          <!-- Ask Teacher Q&A (Mouth Speaks Answer) -->
+          <div class="pt-2 border-t border-light-outline-variant flex flex-col gap-1.5">
+            <label for="teacher-question-input" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ба устод савол диҳед (ҷавоб бо сухан)</label>
+            <div class="flex items-center gap-2">
+              <input id="teacher-question-input" type="text" value maxlength="120" onkeydown="if(event.key===&#39;Enter&#39;){askTeacherQuestion();}" placeholder="Саволи худро нависед..." class="flex-1 min-w-0 px-3 py-2 rounded-lg border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:outline-none">
+              <button type="button" onclick="askTeacherQuestion()" class="inline-flex items-center gap-1 px-3 py-2 rounded-lg bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">record_voice_over</span>
+                <span>Ҷавоб</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Speech Language (All App & Learning Languages) -->
+          <div class="pt-2 border-t border-light-outline-variant flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Забони сухани устод (Ҳамаи 120 забон)</span>
+              <span id="speech-lang-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">120</span>
+            </div>
+            <div id="speech-lang-bar" class="flex flex-wrap gap-1.5">
+              <button type="button" onclick="setSpeechLang(&#39;tj&#39;)" data-lang="tj" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">Тоҷикӣ (Настройка)</button>
+              <button type="button" onclick="setSpeechLang(&#39;en&#39;)" data-lang="en" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-primary bg-light-secondary-container text-light-on-secondary-container">EN</button>
+              <button type="button" onclick="setSpeechLang(&#39;ru&#39;)" data-lang="ru" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">RU</button>
+              <button type="button" onclick="setSpeechLang(&#39;de&#39;)" data-lang="de" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">DE</button>
+              <button type="button" onclick="setSpeechLang(&#39;es&#39;)" data-lang="es" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">ES</button>
+              <button type="button" onclick="setSpeechLang(&#39;fr&#39;)" data-lang="fr" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">FR</button>
+              <button type="button" onclick="setSpeechLang(&#39;zh&#39;)" data-lang="zh" class="lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">ZH</button>
+            </div>
+            <select id="all-app-langs-select" aria-label="Интихоби дилхоҳ забони барнома барои омӯзиш" onchange="setSpeechLang(this.value)" class="w-full px-3 py-2 rounded-lg border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:outline-none"></select>
+          </div>
+        </article>
+      </section>
+
+      <!-- 7 Teachers List -->
+      <section aria-labelledby="mentors-list-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="mentors-list-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">7 устоди зебо (3 мард · 4 зан)</h2>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">1–7</span>
+        </div>
+
+        <div id="mentors-grid" class="grid grid-cols-1 gap-gutter-sm"></div>
+      </section>
+    </main>
+
+    <!-- Bottom Action -->
+    <footer class="bg-light-surface border-t border-light-outline-variant px-page-margin py-4">
+      <button id="confirm-mentor-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+        <span id="confirm-btn-text" data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Интихоби ин намуд</span>
+      </button>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="812396b165c3d212===../../images/teacher_amir.jpg|||11311105fef3a901===../../images/teacher_somon.jpg|||a1b81afbab8b41e2===../../images/teacher_farid.jpg|||ccbac94f53f9051d===../../images/teacher_nigina.jpg|||5d25164630df6f1d===../../images/teacher_madina.jpg|||133a45bf78c1698a===../../images/teacher_zarrina.jpg|||c1d6a46449b525c4===../../images/teacher_sabina.jpg">
+    const MENTORS = [
+      { id: 0, gender: "Мард", img: "https://lh3.googleusercontent.com/aida/ALJJyrDc_yETfDHgqc30cjkcpVxpkALirE9r-Lw6onMRFl1B_cUuGiLry6DZEcwu59at6A9gLpiCqFnPWYAvBAJGmFKYQJt8ktbAA0N2yyZYNe7qdEYvzgVENcc2UeZUBDHXGX_pwUP-Rs6EHPG3o8IwErkcnendrLzLN2kGOiWGFxegvBG734OW2-dRl8E2vvC11vSzWFY2OolJ5cSQ87pzT7ej8FsuN82udwNzxNVDiGccp57G5UE",    anim: "anim-float",   c1: "#22D3EE", c2: "#6366F1", c3: "#A855F7", title: "Устод Амир",    specialty: "Мард · Айнаки AI",   desc: "Устод Амир — муаллими ором ва бовиқор бо симои 3D, айнаки ҳушманд ва гӯшмонаки AI." },
+      { id: 1, gender: "Мард", img: "https://lh3.googleusercontent.com/aida/ALJJyrAKTsWAj5b68DilT7fhHfJT_zKr7x64T9c5ikrboyYXdDjDruaF1Zrdz5-yVqw3So81U8SSm9aqZ_A87vDmkVkFAjDcXtze0Z3_FtvLi7t3A_S2Tvbp49k8fCF_8DgH8cSDDm6n_RN7z6Dl9JQEJGUMEF-qMDC7_3EqAbcjFBuU3wCF_RSMpdwUQHsCCXBUQWUPVRyw9ngW9G2yRgqQdylT2yIUJXEIZ8HQ9Le-R2S1_N3R-eIkfw",   anim: "anim-bounce",  c1: "#38BDF8", c2: "#4F46E5", c3: "#9333EA", title: "Устод Сомон",   specialty: "Мард · Гӯшмонак",    desc: "Устод Сомон — устоди пурэнержӣ бо гӯшмонаки студиявӣ барои машқҳои шунавоӣ ва гуфтугӯ." },
+      { id: 2, gender: "Мард", img: "https://lh3.googleusercontent.com/aida/ALJJyrCl0tzBbtai1D0KjGIEhzESD4u-tqrwJCXVGq96z20uOds2FohQlleXEgcyvtVlzlE4keP9xFD1xWxW0t4oUzWmkZDm5F72eTjEOGL3F30EGSKoSHXe5T5AwJyD7WsyiuDGS5BEC2a8CnPYyon-pihd2aZ62iONLXuisHg5pWAUK4UvUp2NW5AcpJ0YsIMdht4b9cPr9jLACx2aZMfDEdq6ZuDS_ROKodbJA2GfT64Koan3dXF9bA",   anim: "anim-swing",   c1: "#06B6D4", c2: "#3B82F6", c3: "#8B5CF6", title: "Устод Фарид",   specialty: "Мард · Классикӣ",    desc: "Устод Фарид — устоди расмӣ ва хушсухан бо костюми классикӣ ва гӯшмонаки омӯзишӣ." },
+      { id: 3, gender: "Зан",  img: "https://lh3.googleusercontent.com/aida/ALJJyrCDl0kBBMiyqBq_5kFqtUakAUpm2SzUT3IDOlVB0teC84BPKhx0rM2THI62Q0JuAoxfRB8ZZV0l65VnrPuf1LP-Zkj1Zi5-xDHdmZFlUuy8Gra6dDfwskSCcT1CAPhk65cd-4oFR7WSrAkGEXm8viZzS5TXjAjCZosOKgyd5zvQB0qTpEvFXfMV7sfLeOHCuBdh5feCumixEutNPekZFwbB0ZxwlaW_KUonc1M7hvJyicA9Ccbc8gPK",  anim: "anim-twinkle", c1: "#22D3EE", c2: "#818CF8", c3: "#C084FC", title: "Устод Нигина",  specialty: "Зан · Гӯшмонаки AI", desc: "Устод Нигина — муаллимаи зебои 3D бо мӯйҳои мавҷдори тиллоранг ва гӯшмонаки омӯзишӣ." },
+      { id: 4, gender: "Зан",  img: "https://lh3.googleusercontent.com/aida/ALJJyrBCnpxIFTeo_3UaweW686mXaEtSnoRvZGVFzBhWuOcZ5wdF0qDM9qCavWbu7a9aQ-HRuLFlVsO5Q2l25YZgXpFVIJ7HaX_8RV8IAfEM2IIjkTsEVs_n_5okoUf0aY1qj6ZNATWZhG9xCVleRBYZHnZQ2pe3aTXjG4XtixhUKEiA00gzHB6g67qJC-TjmSkTvtBQ99YYFcTbjbkDZ34DX8F5jCFzFl4_s09GIyHaZ6Z9xdWfT3WrR9nn",  anim: "anim-pulse",   c1: "#67E8F9", c2: "#6366F1", c3: "#D946EF", title: "Устод Мадина",  specialty: "Зан · Марворид",     desc: "Устод Мадина — муаллимаи бовиқор бо гӯшворҳои марворид, табассуми гарм ва садои равшан." },
+      { id: 5, gender: "Зан",  img: "https://lh3.googleusercontent.com/aida/ALJJyrDzGAnAhD2tN0SzIslejPJ7T-J8Asno_JPhB5ZPTAGpy5DXAjksTVxkUn761nyVjjOaRNgb07yBwEb-gXn6c-s4AXkDquBuVNBFVC7KPgEGwAk6Ula7bIKskNZhoi1xE-79p0PJwrMno2Z6gqjEfwF31wg6iwPrPBKUQlPRF8rBoYh3F_hc6MixGBBSxtLP_j45JovPuUW9_ZF3HXXQ9s0hneYvEPS0UIEnnIk22W0fPfum2U-zjkIY4Q", anim: "anim-wobble",  c1: "#38BDF8", c2: "#7C3AED", c3: "#E879F9", title: "Устод Заррина", specialty: "Зан · Мӯйи дароз",   desc: "Устод Заррина — муаллимаи дилкаш бо мӯйҳои дарозу тобон ва услуби муосири 3D." },
+      { id: 6, gender: "Зан",  img: "https://lh3.googleusercontent.com/aida/ALJJyrDFJhP4oCVD8vdyU9qyK97XWMVzVN7R4theuQqho8f2fT9DAN1kAy-9E5YMWMkFtC6qBHrWL_igrZ4W49gKSXuXr58mpWPkaoBlnfcO0nm94DtFm6wdxEfcj3ZcrVakDvBTZym2WEZ6tnS1gBOcaZG-2Jjdk9dI0kDTpPLdIRoQS-QpTmOecdIIuDGKbNAFM4LFCXfLMbR_wVcZ039qia2h2eVOFeYEy8qs_rV9NnxanjmeGUDoJMhZ",  anim: "anim-float",   c1: "#2DD4BF", c2: "#6366F1", c3: "#A855F7", title: "Устод Сабина",  specialty: "Зан · Симои мулоим", desc: "Устод Сабина — муаллимаи меҳрубон бо нигоҳи дурахшон ва тарзи таълими фаҳмо." }
+    ];
+
+    let selectedId = 0;
+    let isOrbiting = true;
+    let baseAngle = 0;
+    let pulsePhase = 0;
+    let lastTs = 0;
+
+    function buildFaceSvg(m, sizeCls) {
+      const blinkDelay = ((m.id * 1.15) % 4.5).toFixed(2);
+      return `
+        <div class="relative ${sizeCls} ${m.anim} rounded-full p-[2px] pointer-events-none select-none shadow-md"
+             style="background: linear-gradient(135deg, ${m.c1}, ${m.c2}, ${m.c3});">
+          <div class="w-full h-full rounded-full overflow-hidden bg-[#0B123D] relative">
+            <img src="${m.img}" alt="${m.title}" class="w-full h-full object-cover object-top" />
+            <div class="eye-lid eye-lid-left" style="animation-delay:${blinkDelay}s"></div>
+            <div class="eye-lid eye-lid-right" style="animation-delay:${blinkDelay}s"></div>
+            <div class="mouth-speak-overlay"></div>
+            <div class="absolute inset-0 rounded-full ring-1 ring-inset ring-white/25 pointer-events-none"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderOrbitNodes() {
+      const shadowLayer = document.getElementById("orbit-shadows-layer");
+      if (shadowLayer) {
+        shadowLayer.innerHTML = MENTORS.map((_, i) => `<div id="orbit-shadow-${i}" class="orb-cast-shadow"></div>`).join("");
+      }
+      const layer = document.getElementById("orbit-nodes-layer");
+      layer.innerHTML = MENTORS.map((m, i) => `
+        <button
+          type="button"
+          id="orbit-node-${i}"
+          onclick="selectMentor(${i}, true)"
+          aria-label="${m.title} (${m.gender})"
+          title="${m.title}"
+          class="orbit-node ai-orb flex items-center justify-center transition-transform duration-state-change"
+        >
+          ${buildFaceSvg(m, "w-[34px] h-[34px]")}
+        </button>
+      `).join("");
+      syncNodeStyles();
+    }
+
+    function syncNodeStyles() {
+      MENTORS.forEach((m, i) => {
+        const el = document.getElementById(`orbit-node-${i}`);
+        if (!el) return;
+        const speakingCls = el.classList.contains("is-speaking") ? " is-speaking" : "";
+        if (i === selectedId) {
+          el.className = "orbit-node ai-orb flex items-center justify-center z-20" + speakingCls;
+        } else {
+          el.className = "orbit-node ai-orb flex items-center justify-center z-10" + speakingCls;
+        }
+      });
+    }
+
+    let teacherName = "";
+    let speechLang = "en";
+
+    const APP_LANGUAGES = [
+      ["tj", "Тоҷикӣ", "Тоҷикӣ", "tg-TJ"], ["en", "English", "Англисӣ", "en-US"], ["us", "English (US)", "Англисӣ (ИМА)", "en-US"],
+      ["ru", "Русский", "Русӣ", "ru-RU"], ["de", "Deutsch", "Олмонӣ", "de-DE"], ["fr", "Français", "Фаронсавӣ", "fr-FR"],
+      ["es", "Español", "Испанӣ", "es-ES"], ["it", "Italiano", "Итолиёвӣ", "it-IT"], ["zh", "中文", "Чинӣ", "zh-CN"],
+      ["jp", "日本語", "Ҷопонӣ", "ja-JP"], ["kr", "한국어", "Кореягӣ", "ko-KR"], ["sa", "العربية", "Арабӣ", "ar-SA"],
+      ["tr", "Türkçe", "Туркӣ", "tr-TR"], ["ir", "فارسی", "Форсӣ", "fa-IR"], ["af", "دری / پښتو", "Дарӣ / Пашту", "fa-AF"],
+      ["uz", "Oʻzbekcha", "Ӯзбекӣ", "uz-UZ"], ["kz", "Қазақша", "Қазоқӣ", "kk-KZ"], ["kg", "Кыргызча", "Қирғизӣ", "ky-KG"],
+      ["tm", "Türkmençe", "Туркманӣ", "tk-TM"], ["az", "Azərbaycanca", "Озарбойҷонӣ", "az-AZ"], ["in", "हिन्दी", "Ҳиндӣ", "hi-IN"],
+      ["pk", "اردو", "Урду", "ur-PK"], ["bd", "বাংলা", "Бенгалӣ", "bn-BD"], ["id", "Bahasa Indonesia", "Индонезӣ", "id-ID"],
+      ["my", "Bahasa Melayu", "Малайӣ", "ms-MY"], ["th", "ไทย", "Тайландӣ", "th-TH"], ["vn", "Tiếng Việt", "Ветнамӣ", "vi-VN"],
+      ["ph", "Filipino", "Филиппинӣ", "fil-PH"], ["pt", "Português", "Португалӣ", "pt-PT"], ["br", "Português (BR)", "Португалӣ (БР)", "pt-BR"],
+      ["nl", "Nederlands", "Ҳолландӣ", "nl-NL"], ["pl", "Polski", "Лаҳистонӣ", "pl-PL"], ["ua", "Українська", "Украинӣ", "uk-UA"],
+      ["se", "Svenska", "Шведӣ", "sv-SE"], ["no", "Norsk", "Норвегӣ", "nb-NO"], ["dk", "Dansk", "Даниягӣ", "da-DK"],
+      ["fi", "Suomi", "Финӣ", "fi-FI"], ["gr", "Ελληνικά", "Юнонӣ", "el-GR"], ["cz", "Čeština", "Чехӣ", "cs-CZ"],
+      ["ro", "Română", "Руминӣ", "ro-RO"], ["hu", "Magyar", "Маҷорӣ", "hu-HU"], ["at", "Deutsch (AT)", "Олмонӣ (АТ)", "de-AT"],
+      ["ch", "Deutsch / Français", "Швейтсарӣ", "de-CH"], ["be", "Nederlands / FR", "Белгиягӣ", "nl-BE"], ["ie", "Gaeilge", "Ирландӣ", "ga-IE"],
+      ["is", "Íslenska", "Исландӣ", "is-IS"], ["sk", "Slovenčina", "Словакӣ", "sk-SK"], ["bg", "Български", "Булғорӣ", "bg-BG"],
+      ["rs", "Српски", "Сербӣ", "sr-RS"], ["hr", "Hrvatski", "Хорватӣ", "hr-HR"], ["si", "Slovenščina", "Словенӣ", "sl-SI"],
+      ["lt", "Lietuvių", "Литвонӣ", "lt-LT"], ["lv", "Latviešu", "Латвиягӣ", "lv-LV"], ["ee", "Eesti", "Эстонӣ", "et-EE"],
+      ["by", "Беларуская", "Беларусӣ", "be-BY"], ["md", "Română (MD)", "Молдовӣ", "ro-MD"], ["ge", "ქართული", "Гурҷӣ", "ka-GE"],
+      ["am", "Հայերեն", "Арманӣ", "hy-AM"], ["il", "עברית", "Ибрӣ", "he-IL"], ["ae", "العربية (AE)", "Арабӣ (ИМ)", "ar-AE"],
+      ["eg", "العربية (EG)", "Арабӣ (Миср)", "ar-EG"], ["ma", "العربية / Amazigh", "Марокашӣ", "ar-MA"], ["dz", "العربية (DZ)", "Алҷазоирӣ", "ar-DZ"],
+      ["tn", "العربية (TN)", "Тунисӣ", "ar-TN"], ["ng", "Hausa / Yoruba", "Нигериягӣ", "ha-NG"], ["ke", "Kiswahili", "Суахилӣ", "sw-KE"],
+      ["tz", "Kiswahili (TZ)", "Суахилӣ (ТЗ)", "sw-TZ"], ["et", "አማርኛ", "Амҳарӣ", "am-ET"], ["za", "isiZulu / Afrikaans", "Африқои Ҷанубӣ", "zu-ZA"],
+      ["gh", "Akan / Twi", "Ганагӣ", "ak-GH"], ["sn", "Wolof / Français", "Сенегалӣ", "fr-SN"], ["ca", "English / Français", "Канадагӣ", "en-CA"],
+      ["mx", "Español (MX)", "Испанӣ (МХ)", "es-MX"], ["ar", "Español (AR)", "Испанӣ (АР)", "es-AR"], ["co", "Español (CO)", "Испанӣ (КО)", "es-CO"],
+      ["cl", "Español (CL)", "Испанӣ (ЧЛ)", "es-CL"], ["pe", "Español / Quechua", "Перугӣ", "es-PE"], ["ve", "Español (VE)", "Венесуэлӣ", "es-VE"],
+      ["cu", "Español (CU)", "Кубагӣ", "es-CU"], ["au", "English (AU)", "Англисӣ (АУ)", "en-AU"], ["nz", "English / Māori", "Маорӣ / Англисӣ", "en-NZ"],
+      ["fj", "Vosa Vakaviti", "Фиҷӣ", "fj-FJ"], ["pg", "Tok Pisin", "Ток Писин", "tpi-PG"], ["mn", "Монгол", "Муғулӣ", "mn-MN"],
+      ["np", "नेपाली", "Непалӣ", "ne-NP"], ["lk", "සිංහල", "Синҳалӣ", "si-LK"], ["mm", "မြန်မာစာ", "Бирмагӣ", "my-MM"],
+      ["kh", "ភាសាខ្មែរ", "Кхмерӣ", "km-KH"], ["la", "ລາວ", "Лаосӣ", "lo-LA"], ["sg", "English / 华语", "Сингапурӣ", "en-SG"],
+      ["tw", "繁體中文", "Чинии анъанавӣ", "zh-TW"], ["hk", "粵語", "Кантонӣ", "zh-HK"], ["iq", "العربية / کوردی", "Арабӣ / Курдӣ", "ar-IQ"],
+      ["jo", "العربية (JO)", "Урдунӣ", "ar-JO"], ["lb", "العربية (LB)", "Лубнонӣ", "ar-LB"], ["sy", "العربية (SY)", "Суриягӣ", "ar-SY"],
+      ["qa", "العربية (QA)", "Қатарӣ", "ar-QA"], ["kw", "العربية (KW)", "Кувайтӣ", "ar-KW"], ["om", "العربية (OM)", "Уммонӣ", "ar-OM"],
+      ["bh", "العربية (BH)", "Баҳрайнӣ", "ar-BH"], ["ye", "العربية (YE)", "Яманӣ", "ar-YE"], ["al", "Shqip", "Албанӣ", "sq-AL"],
+      ["mk", "Македонски", "Македонӣ", "mk-MK"], ["ba", "Bosanski", "Босниягӣ", "bs-BA"], ["me", "Crnogorski", "Черногорӣ", "sr-ME"],
+      ["lu", "Lëtzebuergesch", "Люксембургӣ", "lb-LU"], ["mt", "Malti", "Малтагӣ", "mt-MT"], ["cy", "Ελληνικά / Türkçe", "Кипрӣ", "el-CY"],
+      ["ec", "Español (EC)", "Эквадорӣ", "es-EC"], ["bo", "Español / Aymara", "Боливиягӣ", "es-BO"], ["py", "Español / Guaraní", "Парагвайӣ", "es-PY"],
+      ["uy", "Español (UY)", "Уругвайӣ", "es-UY"], ["cr", "Español (CR)", "Коста-Рикагӣ", "es-CR"], ["pa", "Español (PA)", "Панамагӣ", "es-PA"],
+      ["do", "Español (DO)", "Доминиканӣ", "es-DO"], ["gt", "Español (GT)", "Гватемалӣ", "es-GT"], ["hn", "Español (HN)", "Ҳондурасӣ", "es-HN"],
+      ["ug", "Luganda / Swahili", "Угандагӣ", "sw-UG"], ["rw", "Kinyarwanda", "Руандагӣ", "rw-RW"], ["mg", "Malagasy", "Малагасӣ", "mg-MG"]
+    ];
+
+    const NATIVE_GREETINGS = {
+      tj: (n, t) => n ? `Салом! Ман ${n} ҳастам — устоди шумо. Биёед якҷоя омӯзем!` : `Салом! Ман устоди шумо (${t}) ҳастам. Биёед якҷоя омӯзем!`,
+      en: (n, t) => n ? `Hello! I am ${n}, your AI teacher. Let's practice English together!` : `Hello! I am your AI teacher (${t}). Let's practice English together!`,
+      ru: (n, t) => n ? `Привет! Я ${n}, твой учитель. Давай учить язык вместе!` : `Привет! Я твой учитель (${t}). Давай учить язык вместе!`,
+      de: (n, t) => n ? `Hallo! Ich bin ${n}, dein Lehrer. Lass uns zusammen Deutsch lernen!` : `Hallo! Ich bin dein Lehrer (${t}). Lass uns zusammen Deutsch lernen!`,
+      es: (n, t) => n ? `¡Hola! Soy ${n}, tu profesor. ¡Practiquemos español juntos!` : `¡Hola! Soy tu profesor (${t}). ¡Practiquemos español juntos!`,
+      fr: (n, t) => n ? `Bonjour ! Je suis ${n}, ton professeur. Apprenons le français ensemble !` : `Bonjour ! Je suis ton professeur (${t}). Apprenons le français ensemble !`,
+      zh: (n, t) => n ? `你好！我是你的老师${n}。我们一起学中文吧！` : `你好！我是你的AI老师。我们一起学中文吧！`,
+      it: (n) => n ? `Ciao! Sono ${n}, il tuo insegnante. Impariamo insieme!` : `Ciao! Sono il tuo insegnante AI. Impariamo insieme!`,
+      jp: (n) => n ? `こんにちは！私は${n}先生です。一緒に勉強しましょう！` : `こんにちは！私はAI先生です。一緒に勉強しましょう！`,
+      kr: (n) => n ? `안녕하세요! 저는 ${n} 선생님입니다. 함께 배워요!` : `안녕하세요! 저는 AI 선생님입니다. 함께 배워요!`,
+      sa: (n) => n ? `مرحباً! أنا ${n}، معلمك الذكي. هيا نتعلم معاً!` : `مرحباً! أنا معلمك الذكي. هيا نتعلم معاً!`,
+      tr: (n) => n ? `Merhaba! Ben ${n}, senin öğretmenin. Hadi birlikte öğrenelim!` : `Merhaba! Ben senin yapay zeka öğretmeninim. Hadi birlikte öğrenelim!`,
+      ir: (n) => n ? `سلام! من ${n} هستم، معلم هوش مصنوعی شما. بیایید با هم یاد بگیریم!` : `سلام! من معلم هوش مصنوعی شما هستم. بیایید با هم یاد بگیریم!`,
+      uz: (n) => n ? `Salom! Men ${n}, sizning o'qituvchingizman. Keling, birga o'rganamiz!` : `Salom! Men sizning AI o'qituvchingizman. Keling, birga o'rganamiz!`,
+      pt: (n) => n ? `Olá! Eu sou ${n}, seu professor. Vamos aprender juntos!` : `Olá! Eu sou seu professor de IA. Vamos aprender juntos!`
+    };
+
+    const SPEECH_LANGS = {};
+    APP_LANGUAGES.forEach(([code, nativeName, tajikName, bcp47]) => {
+      const fn = NATIVE_GREETINGS[code] || NATIVE_GREETINGS[code.slice(0, 2)];
+      SPEECH_LANGS[code] = {
+        bcp47,
+        label: nativeName,
+        tajikName,
+        greet: fn ? fn : (n, t) => n
+          ? `Салом! Ман ${n} — устоди шумо барои забони ${tajikName} (${nativeName}) ҳастам!`
+          : `Салом! Ман устоди шумо (${t}) барои забони ${tajikName} (${nativeName}) ҳастам!`
+      };
+    });
+    SPEECH_LANGS.tg = SPEECH_LANGS.tj;
+    SPEECH_LANGS.gb = SPEECH_LANGS.en;
+    SPEECH_LANGS.cn = SPEECH_LANGS.zh;
+
+    try {
+      const savedLang = (localStorage.getItem("zabonomuz_speech_lang") || localStorage.getItem("zabonomuz_target_lang") || localStorage.getItem("zabonomuz_app_lang") || "").toLowerCase();
+      if (savedLang && SPEECH_LANGS[savedLang]) speechLang = savedLang === "tg" ? "tj" : savedLang === "gb" ? "en" : savedLang === "cn" ? "zh" : savedLang;
+    } catch (e) {}
+
+    (function populateAllLangSelect() {
+      const sel = document.getElementById("all-app-langs-select");
+      if (!sel) return;
+      sel.innerHTML = APP_LANGUAGES.map(([code, nativeName, tajikName]) =>
+        `<option value="${code}">${tajikName} · ${nativeName} (${code.toUpperCase()})</option>`
+      ).join("");
+      sel.value = speechLang;
+    })();
+
+    function syncSpeechLangPills() {
+      document.querySelectorAll(".lang-pill").forEach((btn) => {
+        const isActive = btn.dataset.lang === speechLang;
+        btn.className = isActive
+          ? "lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-primary bg-light-secondary-container text-light-on-secondary-container"
+          : "lang-pill px-2.5 py-1 rounded-full text-[12px] font-label border border-light-outline-variant bg-light-surface-container-low text-light-on-surface";
+      });
+      const sel = document.getElementById("all-app-langs-select");
+      if (sel && sel.value !== speechLang) sel.value = speechLang;
+    }
+
+    function setSpeechLang(code) {
+      const norm = (code || "").toLowerCase();
+      const resolved = norm === "tg" ? "tj" : norm === "gb" ? "en" : norm === "cn" ? "zh" : norm;
+      if (!SPEECH_LANGS[resolved]) return;
+      speechLang = resolved;
+      try {
+        localStorage.setItem("zabonomuz_speech_lang", resolved);
+        if (resolved !== "tj") localStorage.setItem("zabonomuz_target_lang", resolved);
+      } catch (e) {}
+      syncSpeechLangPills();
+      renderSelectedInfo();
+      speakMentor(selectedId);
+    }
+
+    function setTeacherName(name) {
+      teacherName = (name || "").trim();
+      renderSelectedInfo();
+    }
+
+    function renderSelectedInfo() {
+      const m = MENTORS[selectedId];
+      const numStr = String(selectedId + 1).padStart(2, "0");
+      const langObj = SPEECH_LANGS[speechLang] || SPEECH_LANGS.en;
+
+      document.getElementById("dock-counter").textContent = `${numStr} / 07`;
+
+      const selBadge = document.getElementById("selected-mentor-badge");
+      selBadge.style.background = "transparent";
+      selBadge.innerHTML = buildFaceSvg(m, "w-12 h-12");
+
+      document.getElementById("selected-mentor-heading").textContent = `Устоди фаъол · ${m.gender}`;
+      document.getElementById("selected-mentor-title").textContent = teacherName ? `${teacherName} · ${m.title}` : m.title;
+      document.getElementById("selected-mentor-sub").textContent = `Устоди AI · #${numStr} · ${langObj.label}`;
+      document.getElementById("selected-mentor-desc").textContent = m.desc;
+      document.getElementById("speech-text").textContent = `«${langObj.greet(teacherName, m.title)}»`;
+      document.getElementById("confirm-btn-text").textContent = teacherName ? `Интихоб: ${teacherName}` : `Интихоб: ${m.title}`;
+      syncSpeechLangPills();
+    }
+
+    let speakTimer = null;
+    function askTeacherQuestion() {
+      const inp = document.getElementById("teacher-question-input");
+      const q = (inp ? inp.value : "").trim() || "Чӣ тавр забонро тезтар омӯзам?";
+      const m = MENTORS[selectedId];
+      const name = teacherName || m.title;
+      const langObj = SPEECH_LANGS[speechLang] || SPEECH_LANGS.en;
+      const answers = {
+        tj: `Саволи хуб! Дар бораи «${q}» — ман ${name}, ҳар рӯз 15 дақиқа бо ман машқ кунед, зуд меомӯзед!`,
+        en: `Great question about "${q}"! I am ${name}. Practice speaking 15 minutes daily with me and you will master ${langObj.label}!`,
+        ru: `Отличный вопрос про «${q}»! Я ${name}. Занимайтесь со мной по 15 минут каждый день, и результат придёт быстро!`,
+        de: `Gute Frage zu „${q}“! Ich bin ${name}. Übe jeden Tag 15 Minuten mit mir!`,
+        es: `¡Buena pregunta sobre "${q}"! Soy ${name}. ¡Practica 15 minutos cada día conmigo!`,
+        fr: `Excellente question sur « ${q} » ! Je suis ${name}. Pratique 15 minutes par jour avec moi !`,
+        zh: `关于“${q}”的好问题！我是${name}。每天和我练习15分钟，你会进步很快！`
+      };
+      const ans = answers[speechLang] || `Саволи хуб дар бораи «${q}»! Ман ${name} бо забони ${langObj.tajikName} (${langObj.label}) ба шумо кӯмак мекунам!`;
+      speakMentor(selectedId, ans);
+    }
+
+    function speakMentor(id, customPhrase) {
+      const m = MENTORS[id];
+      const langObj = SPEECH_LANGS[speechLang] || SPEECH_LANGS.en;
+      const phrase = customPhrase || langObj.greet(teacherName, m.title);
+      document.getElementById("speech-text").textContent = `«${phrase}»`;
+
+      const orbEl = document.getElementById(`orbit-node-${id}`);
+      const badgeEl = document.getElementById("selected-mentor-badge");
+      document.querySelectorAll(".is-speaking").forEach(el => el.classList.remove("is-speaking"));
+      if (orbEl) orbEl.classList.add("is-speaking");
+      if (badgeEl) badgeEl.classList.add("is-speaking");
+
+      if (speakTimer) clearTimeout(speakTimer);
+      speakTimer = setTimeout(() => {
+        if (orbEl) orbEl.classList.remove("is-speaking");
+        if (badgeEl) badgeEl.classList.remove("is-speaking");
+      }, 3200);
+
+      try {
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(phrase);
+          utter.lang = langObj.bcp47;
+          utter.rate = 0.96;
+          utter.pitch = 1.0;
+          utter.onend = () => {
+            if (orbEl) orbEl.classList.remove("is-speaking");
+            if (badgeEl) badgeEl.classList.remove("is-speaking");
+          };
+          window.speechSynthesis.speak(utter);
+        }
+      } catch (e) {}
+    }
+
+    function renderMentorsGrid() {
+      const grid = document.getElementById("mentors-grid");
+      grid.innerHTML = MENTORS.map((m, i) => {
+        const isSel = i === selectedId;
+        const cls = isSel
+          ? "border-light-primary bg-light-secondary-container/40 text-light-on-surface"
+          : "border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary";
+        const checkIcon = isSel ? "check_circle" : "radio_button_unchecked";
+        const checkCls = isSel ? "text-light-primary" : "text-light-on-surface-variant";
+        return `
+          <button
+            type="button"
+            onclick="selectMentor(${i}, true)"
+            class="flex items-center justify-between gap-2.5 p-2.5 rounded-md border ${cls} text-left transition-colors duration-state-change min-w-0"
+          >
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="ai-orb relative w-10 h-10 flex items-center justify-center shrink-0">
+                ${buildFaceSvg(m, "w-10 h-10")}
+              </div>
+              <div class="min-w-0">
+                <div data-design-text-token="label-sm" class="font-label text-label-sm truncate">${m.title}</div>
+                <div data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant truncate">${m.specialty}</div>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] shrink-0 ${checkCls}" aria-hidden="true">${checkIcon}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function positionOrbitNodes() {
+      const radius = 136;
+      const tiltCos = Math.cos((62 * Math.PI) / 180);
+      const ringFloat = Math.sin(pulsePhase * 1.4) * 5;
+
+      MENTORS.forEach((m, i) => {
+        const el = document.getElementById(`orbit-node-${i}`);
+        if (!el) return;
+        const deg = baseAngle + i * (360 / MENTORS.length);
+        const rad = (deg * Math.PI) / 180;
+        const r = i === selectedId ? radius + 12 : radius;
+        const x = Math.cos(rad) * r;
+        const z = Math.sin(rad);
+        const y = z * r * tiltCos + ringFloat;
+        const perspScale = 0.72 + (z + 1) * 0.24;
+        const selBoost = i === selectedId ? 1.14 : 1.0 + Math.sin(pulsePhase * 2.4 + i * 0.65) * 0.03;
+        el.style.transform = `translate(${x.toFixed(2)}px, ${y.toFixed(2)}px) scale(${(perspScale * selBoost).toFixed(3)})`;
+        el.style.zIndex = String(Math.round(50 + z * 30 + (i === selectedId ? 10 : 0)));
+        el.style.opacity = (0.85 + (z + 1) * 0.075).toFixed(2);
+
+        const sh = document.getElementById(`orbit-shadow-${i}`);
+        if (sh) {
+          const shY = z * r * tiltCos + 28;
+          const shScale = perspScale * (1 - ringFloat * 0.014) * (i === selectedId ? 1.12 : 1);
+          sh.style.transform = `translate(${x.toFixed(2)}px, ${shY.toFixed(2)}px) scale(${shScale.toFixed(3)})`;
+          sh.style.opacity = (0.45 + (z + 1) * 0.22 - ringFloat * 0.015).toFixed(2);
+        }
+      });
+    }
+
+    const arenaEl = document.getElementById("orbit-arena");
+    let isDraggingRing = false;
+    let ringStartX = 0;
+    if (arenaEl) {
+      arenaEl.addEventListener("pointerdown", (e) => {
+        if (e.target.closest("button")) return;
+        isDraggingRing = true;
+        ringStartX = e.clientX;
+      });
+      window.addEventListener("pointermove", (e) => {
+        if (!isDraggingRing) return;
+        const dx = e.clientX - ringStartX;
+        ringStartX = e.clientX;
+        baseAngle = (baseAngle + dx * 0.45) % 360;
+        positionOrbitNodes();
+      });
+      window.addEventListener("pointerup", () => { isDraggingRing = false; });
+    }
+
+    function animateOrbit(ts) {
+      if (!lastTs) lastTs = ts;
+      const dt = Math.min(ts - lastTs, 50) / 1000;
+      lastTs = ts;
+      if (isOrbiting) {
+        baseAngle = (baseAngle + dt * 14) % 360;
+        pulsePhase += dt;
+        positionOrbitNodes();
+      }
+      requestAnimationFrame(animateOrbit);
+    }
+
+    function selectMentor(id, shouldSpeak = false) {
+      selectedId = id;
+      syncNodeStyles();
+      renderSelectedInfo();
+      renderMentorsGrid();
+      positionOrbitNodes();
+      if (shouldSpeak) speakMentor(id);
+    }
+
+    function stepMentor(delta) {
+      selectMentor((selectedId + delta + MENTORS.length) % MENTORS.length);
+    }
+
+    function toggleOrbit() {
+      isOrbiting = !isOrbiting;
+      document.getElementById("orbit-icon").textContent = isOrbiting ? "pause" : "play_arrow";
+      document.getElementById("orbit-label").textContent = isOrbiting ? "Таваққуф" : "Гардиш";
+    }
+
+    document.getElementById("confirm-mentor-btn").addEventListener("click", () => {
+      const m = MENTORS[selectedId];
+      try {
+        localStorage.setItem("zabonomuz_teacher_look", String(selectedId));
+        localStorage.setItem("zabonomuz_teacher_name", teacherName);
+      } catch (e) {}
+      speakMentor(selectedId);
+      const label = teacherName || m.title;
+      const btnText = document.getElementById("confirm-btn-text");
+      btnText.textContent = `${label} омода аст ✓`;
+      setTimeout(() => {
+        btnText.textContent = `Интихоб: ${teacherName || MENTORS[selectedId].title}`;
+      }, 2200);
+    });
+
+    (function syncJourneyState() {
+      try {
+        const lang = (localStorage.getItem("zabonomuz_target_lang") || "").toLowerCase();
+        const lvl = localStorage.getItem("zabonomuz_level") || "";
+        const badge = document.querySelector("header [data-design-text-token='label-sm']");
+        if (badge && lang) {
+          badge.textContent = lvl ? `${lang.toUpperCase()} · ${lvl}` : `Қадами 3 · ${lang.toUpperCase()}`;
+        }
+        const backBtn = document.querySelector("header button[aria-label='Бозгашт ба сатҳи забон']");
+        if (backBtn) {
+          const routes = {
+            en: "../level-cube-en/LevelCubeEnMobile.html",
+            ru: "../level-cube-ru/LevelCubeRuMobile.html",
+            de: "../level-cube-de/LevelCubeDeMobile.html",
+            es: "../level-cube-es/LevelCubeEsMobile.html",
+            fr: "../level-cube-mobile/LevelCubeMobile.html",
+            zh: "../level-cube-zh/LevelCubeZhMobile.html"
+          };
+          backBtn.addEventListener("click", () => {
+            window.location.href = routes[lang] || "../level-cube-mobile/LevelCubeMobile.html";
+          });
+        }
+      } catch (e) {}
+    })();
+
+    renderOrbitNodes();
+    renderSelectedInfo();
+    renderMentorsGrid();
+    positionOrbitNodes();
+    requestAnimationFrame(animateOrbit);
+  </script>
+
+
+</body></html>

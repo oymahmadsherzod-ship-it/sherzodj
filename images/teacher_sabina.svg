@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Устод Сабина">
+  <rect width="80" height="80" fill="#134E4A"/>
+  <circle cx="40" cy="78" r="28" fill="#0F766E"/>
+  <path d="M20 42c2-16 11-26 20-26s18 10 20 26c1 16-7 28-20 28S19 58 20 42Z" fill="#5B3A29"/>
+  <ellipse cx="40" cy="46" rx="16" ry="18" fill="#F0C7A6"/>
+  <circle cx="34" cy="46" r="1.5" fill="#1F2937"/>
+  <circle cx="46" cy="46" r="1.5" fill="#1F2937"/>
+  <path d="M36 56c2.4 2.2 5.6 2.2 8 0" fill="none" stroke="#B56858" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M22 62c8 7 28 7 36 0v10H22Z" fill="#0D9488"/>
+</svg>

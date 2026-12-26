@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Куби забонҳо</title>
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="learn.css">
+</head>
+<body class="learn-page">
+  <div class="learn-app">
+    <header class="learn-header">
+      <div class="learn-header-mobile">
+        <div class="brand-block">
+          <a class="back-btn" href="index.html" id="back-btn" aria-label="Бозгашт ба танзимот">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M15 6 9 12l6 6"/>
+            </svg>
+          </a>
+          <h1 id="page-title">Куби забонҳо</h1>
+        </div>
+        <span class="brand-chip">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 3 4.5 7.5v9L12 21l7.5-4.5v-9L12 3Z"/>
+            <path d="M12 12 4.5 7.5M12 12l7.5-4.5M12 12v9"/>
+          </svg>
+          6 · 12 · 8
+        </span>
+      </div>
+
+      <div class="learn-header-desktop">
+        <div class="desktop-brand">
+          <a class="cube-mark" href="index.html" id="back-btn-desktop" aria-label="Бозгашт ба танзимот">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 3 4.5 7.5v9L12 21l7.5-4.5v-9L12 3Z"/>
+              <path d="M12 12 4.5 7.5M12 12l7.5-4.5M12 12v9"/>
+            </svg>
+          </a>
+          <div>
+            <h1 class="desktop-title">Куби 6-тарафаи забонҳо</h1>
+            <p class="desktop-lead">6 рӯяи забонӣ · 12 теға · 8 қулла — барои интихоб клик кунед ё чархонед</p>
+          </div>
+        </div>
+        <div class="desktop-actions">
+          <span class="brand-chip">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 3 4.5 7.5v9L12 21l7.5-4.5v-9L12 3Z"/>
+              <path d="M12 12 4.5 7.5M12 12l7.5-4.5M12 12v9"/>
+            </svg>
+            6 · 12 · 8
+          </span>
+          <button type="button" class="save-btn save-btn-desktop" id="confirm-cube-btn-desktop">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="m8 12 2.6 2.6L16.5 9"/>
+            </svg>
+            <span class="confirm-btn-text">Интихоби Забони англисӣ</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="learn-main">
+      <section class="cube-column" aria-label="Куби забонҳо">
+        <article class="cube-card">
+          <div class="studio-stage">
+            <div class="cube-scene">
+              <div id="lang-cube" class="cube-3d is-spinning" role="button" tabindex="0" aria-label="Барои гардонидан ва интихоб кардан ба куб клик кунед"></div>
+            </div>
+            <div class="cube-shadow" aria-hidden="true"></div>
+            <div class="stage-dock">
+              <button type="button" class="dock-btn" id="prev-face-btn" aria-label="Тарафи қаблӣ">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M15 6 9 12l6 6"/>
+                </svg>
+              </button>
+              <div id="stage-dots" class="stage-dots"></div>
+              <button type="button" class="dock-btn" id="next-face-btn" aria-label="Тарафи навбатӣ">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="m9 6 6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <aside class="choice-column">
+        <section aria-labelledby="selected-face-heading">
+          <article class="selected-study-card">
+            <div class="selected-study-main">
+              <div id="selected-flag-box" class="flag-slot"></div>
+              <div class="selected-copy">
+                <p id="selected-face-heading" class="kicker">Забони интихобшуда</p>
+                <h3 id="selected-lang-title">Забони англисӣ</h3>
+                <p id="selected-lang-sub">English · Hello!</p>
+              </div>
+            </div>
+            <svg class="check-icon selected-check" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="m8 12 2.6 2.6L16.5 9"/>
+            </svg>
+          </article>
+        </section>
+
+        <section aria-labelledby="faces-list-heading" class="faces-section">
+          <div class="lang-heading-row">
+            <h2 id="faces-list-heading">6 забони рӯи куб</h2>
+            <span class="count-badge">1–6</span>
+          </div>
+          <div id="faces-grid" class="list" role="listbox" tabindex="0" aria-labelledby="faces-list-heading"></div>
+          <p class="status" id="status-line" role="status"></p>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="save-bar">
+      <button type="button" class="save-btn" id="confirm-cube-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="m8 12 2.6 2.6L16.5 9"/>
+        </svg>
+        <span class="confirm-btn-text" id="confirm-btn-text">Интихоби Забони англисӣ</span>
+      </button>
+    </footer>
+  </div>
+
+  <script src="flags.js"></script>
+  <script src="learn.js"></script>
+</body>
+</html>

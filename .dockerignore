@@ -1,0 +1,12 @@
+.git
+.env
+**/.env
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+frontend
+storage
+backend/mlm.db
+*.pyc
+.DS_Store

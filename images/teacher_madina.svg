@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Устод Мадина">
+  <rect width="80" height="80" fill="#3B0764"/>
+  <circle cx="40" cy="78" r="28" fill="#6B21A8"/>
+  <path d="M20 42c2-18 11-28 20-28s18 10 20 28c0 18-8 28-20 28S20 60 20 42Z" fill="#2A1A12"/>
+  <ellipse cx="40" cy="46" rx="16" ry="18" fill="#E2B08A"/>
+  <circle cx="34" cy="46" r="1.5" fill="#1F2937"/>
+  <circle cx="46" cy="46" r="1.5" fill="#1F2937"/>
+  <path d="M36 56c2.4 2 5.6 2 8 0" fill="none" stroke="#A85A4A" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="24" cy="52" r="2.2" fill="#F8FAFC"/>
+  <circle cx="56" cy="52" r="2.2" fill="#F8FAFC"/>
+  <path d="M22 62c8 7 28 7 36 0v10H22Z" fill="#BE185D"/>
+</svg>

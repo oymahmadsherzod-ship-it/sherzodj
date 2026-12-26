@@ -1,0 +1,671 @@
+<!DOCTYPE html><html lang="tg"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интихоби сатҳи забон — Куби 3D (Веб)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0F766E',
+        'light-primary': '#005C55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F766E',
+        'light-on-primary-container': '#A3FAEF',
+        'light-secondary': '#466460',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5E6E1',
+        'light-on-secondary-container': '#4A6864',
+        'light-tertiary': '#7F4025',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#9C573A',
+        'light-on-tertiary-container': '#FFE5DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEFED',
+        'light-surface-container-high': '#E5E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BDC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#80D5CB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#80D5CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0F766E',
+        'dark-on-primary-container': '#A3FAEF',
+        'dark-secondary': '#ACCDC8',
+        'dark-on-secondary': '#173532',
+        'dark-secondary-container': '#304E4B',
+        'dark-on-secondary-container': '#9EBFBA',
+        'dark-tertiary': '#FFB598',
+        'dark-on-tertiary': '#552007',
+        'dark-tertiary-container': '#9C573A',
+        'dark-on-tertiary-container': '#FFE5DB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3E4947',
+        'dark-on-surface-variant': '#BDC9C6',
+        'dark-outline': '#889391',
+        'dark-outline-variant': '#3E4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#006A63',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+        'flag-hover': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'flag-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'flag-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    .studio-stage {
+      background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F7FAF9 65%, #EEF4F2 100%);
+    }
+
+    .cube-scene {
+      width: 260px;
+      height: 260px;
+      perspective: 1100px;
+    }
+
+    .cube-3d {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: grab;
+      user-select: none;
+    }
+
+    .cube-3d:active {
+      cursor: grabbing;
+    }
+
+    .cube-3d.is-spinning {
+      transition: none;
+    }
+
+    .cube-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      transform-style: preserve-3d;
+      background: linear-gradient(155deg, #FFFFFF 0%, #FAFCFB 100%);
+      border: 1px solid rgba(0, 92, 85, 0.08);
+      box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 1),
+        inset 0 -2px 6px rgba(0, 92, 85, 0.03);
+    }
+
+    .flag-8k {
+      position: relative;
+      box-shadow:
+        0 10px 24px rgba(4, 47, 46, 0.18),
+        0 2px 6px rgba(4, 47, 46, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+
+    .flag-8k::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.05) 40%, rgba(255, 255, 255, 0) 62%);
+    }
+
+    .cube-core {
+      position: absolute;
+      inset: 2px;
+      background-color: #FFFFFF;
+      backface-visibility: hidden;
+    }
+
+    .face-front  { transform: rotateY(0deg) translateZ(130px); }
+    .face-right  { transform: rotateY(90deg) translateZ(130px); }
+    .face-back   { transform: rotateY(180deg) translateZ(130px); }
+    .face-left   { transform: rotateY(-90deg) translateZ(130px); }
+    .face-top    { transform: rotateX(90deg) translateZ(130px); }
+    .face-bottom { transform: rotateX(-90deg) translateZ(130px); }
+
+    .core-front  { transform: rotateY(0deg) translateZ(127px); }
+    .core-right  { transform: rotateY(90deg) translateZ(127px); }
+    .core-back   { transform: rotateY(180deg) translateZ(127px); }
+    .core-left   { transform: rotateY(-90deg) translateZ(127px); }
+    .core-top    { transform: rotateX(90deg) translateZ(127px); }
+    .core-bottom { transform: rotateX(-90deg) translateZ(127px); }
+
+    .cube-shadow {
+      width: 244px;
+      height: 32px;
+      border-radius: 9999px;
+      will-change: transform, opacity;
+      background:
+        radial-gradient(ellipse at center, rgba(30, 58, 138, 0.34) 0%, rgba(30, 58, 138, 0.14) 44%, rgba(30, 58, 138, 0) 74%);
+      filter: blur(6px);
+    }
+    @keyframes levelSelectPop {
+      0%   { transform: scale(0.88); box-shadow: 0 0 0 0 rgba(15, 118, 110, 0.45); }
+      55%  { transform: scale(1.07); box-shadow: 0 0 0 10px rgba(15, 118, 110, 0); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(15, 118, 110, 0); }
+    }
+    @keyframes levelCardSlide {
+      0%   { opacity: 0.35; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .level-pop {
+      animation: levelSelectPop 460ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .level-slide {
+      animation: levelCardSlide 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Desktop Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">deployed_code</span>
+          </div>
+          <div class="min-w-0">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Куби сатҳҳои забон (A1–C2)</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Сатҳи дониши худро дар забони интихобшуда муайян кунед</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div id="active-lang-pill" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Фаронсавӣ · A1–C2</span>
+          </div>
+          <button id="confirm-level-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+            <span id="confirm-btn-text" data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Интихоби сатҳи A1</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Responsive Grid -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg lg:py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left: 8K 3D Level Cube -->
+      <section aria-labelledby="desktop-cube-title" class="lg:col-span-7 flex flex-col gap-gutter-md">
+        <div id="lang-switcher" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+
+        <article data-component-id="card-stage" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col">
+          <!-- Stage Header -->
+          <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="desktop-cube-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Куби 6-тарафа</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">A1 · A2 · B1 · B2 · C1 · C2</p>
+            </div>
+            <button id="toggle-spin-btn" type="button" onclick="toggleAutoSpin()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change shrink-0">
+              <span id="spin-icon" class="material-symbols-outlined text-[16px]" aria-hidden="true">pause</span>
+              <span id="spin-label" data-design-text-token="label-sm" class="font-label text-label-sm">Таваққуф</span>
+            </button>
+          </div>
+
+          <!-- Studio 3D Viewport -->
+          <div class="studio-stage relative px-gutter-lg py-12 flex flex-col items-center justify-center gap-8">
+            <div class="cube-scene">
+              <div id="level-cube" class="cube-3d is-spinning" role="button" tabindex="0" aria-label="Барои гардонидан ва интихоб кардан ба куб клик кунед">
+                <!-- 6 Faces injected by JS -->
+              </div>
+            </div>
+
+            <div class="cube-shadow"></div>
+
+            <!-- Floating Control Dock -->
+            <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant">
+              <button type="button" onclick="stepFace(-1)" aria-label="Сатҳи қаблӣ" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+              </button>
+
+              <div id="stage-dots" class="flex items-center gap-2 px-2"></div>
+
+              <button type="button" onclick="stepFace(1)" aria-label="Сатҳи навбатӣ" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Right: Selected Level Meaning & 6 Faces List -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-active-level" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-primary rounded-xl p-gutter-lg flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div id="selected-level-badge" class="shrink-0"></div>
+              <div class="min-w-0">
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Сатҳи интихобшуда</p>
+                <h2 id="selected-level-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-0.5 truncate">A1 — Савияи ибтидоӣ</h2>
+                <p id="selected-level-sub" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant truncate">Забони фаронсавӣ · Bonjour !</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">check_circle</span>
+          </div>
+          <p id="selected-level-meaning" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface bg-light-surface-container-low rounded-lg px-3.5 py-2.5"></p>
+        </article>
+
+        <article data-component-id="card-levels-list" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">6 сатҳи рӯи куб</h3>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">A1–C2</span>
+          </div>
+
+          <div id="levels-grid" class="grid grid-cols-1 gap-gutter-sm"></div>
+        </article>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    const LANGUAGES = {
+      FR: { iso: "FR", nameTj: "Забони фаронсавӣ", shortTj: "Фаронсавӣ", pat: "v3", c1: "#0055A4", c2: "#FFFFFF", c3: "#EF4135", sample: { A1: "Bonjour ! Je m'appelle…", A2: "Je voudrais un café.", B1: "J'aime voyager en train.", B2: "À mon avis, c'est essentiel.", C1: "Cette analyse met en lumière…", C2: "Maîtrise nuancée et idiomatique." } },
+      EN: { iso: "EN", nameTj: "Забони англисӣ",   shortTj: "Англисӣ",   pat: "uk", c1: "#012169", c2: "#FFFFFF", c3: "#C8102E", sample: { A1: "Hello! My name is…", A2: "I would like a coffee.", B1: "I enjoy travelling by train.", B2: "In my view, this matters.", C1: "This analysis highlights…", C2: "Effortless, nuanced fluency." } },
+      ZH: { iso: "ZH", nameTj: "Забони хитоӣ",     shortTj: "Хитоӣ",     pat: "canton", c1: "#DE2910", c2: "#DE2910", c3: "#FFDE00", sample: { A1: "你好！我叫…", A2: "我想要一杯咖啡。", B1: "我喜欢坐火车旅行。", B2: "在我看来，这很重要。", C1: "这项分析阐明了…", C2: "地道而精准的表达。" } },
+      RU: { iso: "RU", nameTj: "Забони русӣ",      shortTj: "Русӣ",      pat: "h3", c1: "#FFFFFF", c2: "#0039A6", c3: "#D52B1E", sample: { A1: "Привет! Меня зовут…", A2: "Я хотел бы чашку кофе.", B1: "Мне нравится путешествовать.", B2: "На мой взгляд, это важно.", C1: "Данный анализ раскрывает…", C2: "Свободное владение языком." } },
+      DE: { iso: "DE", nameTj: "Забони олмонӣ",    shortTj: "Олмонӣ",    pat: "h3", c1: "#000000", c2: "#DD0000", c3: "#FFCE00", sample: { A1: "Hallo! Ich heiße…", A2: "Ich möchte einen Kaffee.", B1: "Ich reise gern mit dem Zug.", B2: "Meiner Meinung nach…", C1: "Diese Analyse verdeutlicht…", C2: "Stilsichere Sprachbeherrschung." } },
+      ES: { iso: "ES", nameTj: "Забони испониёвӣ", shortTj: "Испониёвӣ", pat: "h3", c1: "#AA151B", c2: "#F1BF00", c3: "#AA151B", sample: { A1: "¡Hola! Me llamo…", A2: "Quisiera un café, por favor.", B1: "Me gusta viajar en tren.", B2: "En mi opinión, es clave.", C1: "Este análisis pone de relieve…", C2: "Dominio pleno y natural." } }
+    };
+
+    const LEVELS = [
+      { id: 0, code: "A1", faceClass: "face-front",  rx: 0,   ry: 0,    titleTj: "Савияи ибтидоӣ",       shortMeaningTj: "Шиносоӣ ва ибораҳои содда",   fullMeaningTj: "Фаҳмидан ва истифода бурдани ибораҳои оддии рӯзмарра, шиносоӣ ва саволҳои содда.",           bg1: "#1E3A8A", bg2: "#2563EB" },
+      { id: 1, code: "A2", faceClass: "face-right",  rx: 0,   ry: -90,  titleTj: "Савияи асосӣ",          shortMeaningTj: "Муоширати ҳаррӯза",           fullMeaningTj: "Гуфтугӯ дар мавзӯъҳои маъмулии ҳаррӯза: оила, харид, роҳпурсӣ ва кор.",                      bg1: "#1D4ED8", bg2: "#3B82F6" },
+      { id: 2, code: "B1", faceClass: "face-back",   rx: 0,   ry: -180, titleTj: "Савияи миёна",          shortMeaningTj: "Сӯҳбати озод ва сафар",       fullMeaningTj: "Баёни андеша оид ба кору таҳсил, сафар ва рӯйдодҳои маъмулӣ бо ҷумлаҳои равон.",             bg1: "#312E81", bg2: "#4F46E5" },
+      { id: 3, code: "B2", faceClass: "face-left",   rx: 0,   ry: 90,   titleTj: "Болотар аз миёна",      shortMeaningTj: "Баҳсу мулоҳизаи равон",       fullMeaningTj: "Муоширати озоду боэътимод бо соҳибзабонон, фаҳмидани матнҳои мураккаб ва баҳси фаъол.",      bg1: "#3730A3", bg2: "#4338CA" },
+      { id: 4, code: "C1", faceClass: "face-top",    rx: -90, ry: 0,    titleTj: "Савияи пешрафта",       shortMeaningTj: "Забони илмӣ ва касбӣ",        fullMeaningTj: "Истифодаи дақиқ ва гуногунранги забон дар муҳити касбӣ, илмӣ ва адабӣ.",                      bg1: "#1E1B4B", bg2: "#312E81" },
+      { id: 5, code: "C2", faceClass: "face-bottom", rx: 90,  ry: 0,    titleTj: "Савияи олӣ",            shortMeaningTj: "Фаҳмиш ва баёни комил",       fullMeaningTj: "Донистани нозукиҳои забон мисли соҳибзабон: фаҳмиши пурраи ҳар гуна матн ва сухан.",         bg1: "#172554", bg2: "#1E3A8A" }
+    ];
+
+    let activeLangCode = "FR";
+    let selectedFace = 0;
+    let autoSpin = true;
+    let rotX = -18;
+    let rotY = 28;
+
+    function buildFlagSvg(lang, sizeClass) {
+      let shapes = "";
+      if (lang.pat === "uk") {
+        shapes = `<rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#FFFFFF" stroke-width="4.8"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#C8102E" stroke-width="2.4"/><path d="M18,0 L18,24 M0,12 L36,12" stroke="#FFFFFF" stroke-width="7.2"/><path d="M18,0 L18,24 M0,12 L36,12" stroke="#C8102E" stroke-width="4.2"/>`;
+      } else if (lang.pat === "h3") {
+        shapes = `<rect width="36" height="8" y="0" fill="${lang.c1}"/><rect width="36" height="8" y="8" fill="${lang.c2}"/><rect width="36" height="8" y="16" fill="${lang.c3}"/>`;
+      } else if (lang.pat === "v3") {
+        shapes = `<rect width="12" height="24" x="0" fill="${lang.c1}"/><rect width="12" height="24" x="12" fill="${lang.c2}"/><rect width="12" height="24" x="24" fill="${lang.c3}"/>`;
+      } else if (lang.pat === "canton") {
+        shapes = `<rect width="36" height="24" fill="${lang.c1}"/><circle cx="8" cy="7" r="3" fill="${lang.c3}"/>`;
+      }
+      return `
+        <div class="overflow-hidden rounded-sm border border-light-outline-variant/60 shrink-0 ${sizeClass}">
+          <svg viewBox="0 0 36 24" preserveAspectRatio="none" class="w-full h-full block" aria-hidden="true">${shapes}</svg>
+        </div>
+      `;
+    }
+
+    function buildLevelTile(lv, lang, compact) {
+      const textCls = compact ? "text-[18px]" : "text-[52px]";
+      const padCls = compact ? "w-12 h-8 rounded-lg" : "flag-8k aspect-[3/2] w-full rounded-xl";
+      return `
+        <div class="${padCls} overflow-hidden flex items-center justify-center relative shrink-0" style="background: linear-gradient(135deg, ${lv.bg1} 0%, ${lv.bg2} 100%);">
+          ${compact ? "" : `<span class="absolute top-3 left-3 px-2 py-0.5 rounded-full bg-white/15 text-white font-mono text-[10px] tracking-wider">CEFR</span>`}
+          <span class="font-headline font-bold ${textCls} text-white tracking-tight">${lv.code}</span>
+          ${compact ? "" : `<div class="absolute top-3 right-3">${buildFlagSvg(lang, "w-8 h-5")}</div>`}
+        </div>
+      `;
+    }
+
+    function renderLangSwitcher() {
+      const box = document.getElementById("lang-switcher");
+      box.innerHTML = Object.values(LANGUAGES).map(l => {
+        const isSel = l.iso === activeLangCode;
+        const cls = isSel
+          ? "bg-light-primary text-light-on-primary border-light-primary"
+          : "bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary";
+        return `
+          <button type="button" onclick="setLanguage('${l.iso}')" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border ${cls} transition-colors duration-state-change shrink-0">
+            ${buildFlagSvg(l, "w-5 h-3.5")}
+            <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">${l.shortTj}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderCubeFaces() {
+      const cube = document.getElementById("level-cube");
+      const lang = LANGUAGES[activeLangCode];
+      const coreClasses = ["core-front", "core-right", "core-back", "core-left", "core-top", "core-bottom"];
+      const cores = coreClasses.map(cls => `<div class="cube-core ${cls}"></div>`).join("");
+      const faces = LEVELS.map(lv => `
+        <div class="cube-face ${lv.faceClass} bg-light-surface-container-lowest rounded-xl p-4 flex flex-col items-center justify-between gap-2 text-center">
+          ${buildLevelTile(lv, lang, false)}
+          <div class="w-full flex-1 flex items-center justify-center">
+            <div class="face-label flex flex-col items-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-tight">${lv.titleTj}</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-tight">${lv.shortMeaningTj}</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+      cube.innerHTML = cores + faces;
+    }
+
+    function renderStageDots() {
+      const dots = document.getElementById("stage-dots");
+      dots.innerHTML = LEVELS.map(lv => {
+        const active = lv.id === selectedFace;
+        const cls = active
+          ? "w-6 h-2 rounded-full bg-light-primary transition-colors duration-state-change"
+          : "w-2 h-2 rounded-full bg-light-outline-variant hover:bg-light-on-surface-variant transition-colors duration-state-change";
+        return `<button type="button" onclick="focusFace(${lv.id})" aria-label="${lv.code} — ${lv.titleTj}" class="${cls}"></button>`;
+      }).join("");
+    }
+
+    function renderSelectedInfo() {
+      const lv = LEVELS[selectedFace];
+      const lang = LANGUAGES[activeLangCode];
+      document.getElementById("active-lang-pill").innerHTML = `<span data-design-text-token="label-sm" class="font-label text-label-sm">${lang.shortTj} · A1–C2</span>`;
+      document.getElementById("selected-level-badge").innerHTML = buildLevelTile(lv, lang, true);
+      document.getElementById("selected-level-title").textContent = `${lv.code} — ${lv.titleTj}`;
+      document.getElementById("selected-level-sub").textContent = `${lang.nameTj} · ${lang.sample[lv.code]}`;
+      document.getElementById("selected-level-meaning").textContent = lv.fullMeaningTj;
+      document.getElementById("confirm-btn-text").textContent = `Интихоби сатҳи ${lv.code}`;
+    }
+
+    function renderQuickGrid() {
+      const grid = document.getElementById("levels-grid");
+      const lang = LANGUAGES[activeLangCode];
+      grid.innerHTML = LEVELS.map(lv => {
+        const isSel = lv.id === selectedFace;
+        const borderCls = isSel ? "border-light-primary ring-2 ring-light-primary/20" : "border-light-outline-variant hover:border-light-primary";
+        const iconName = isSel ? "check_circle" : "radio_button_unchecked";
+        const iconCls = isSel ? "text-light-primary" : "text-light-on-surface-variant";
+        return `
+          <div
+            role="button"
+            tabindex="0"
+            data-component-id="card-interactive-level"
+            data-component-type="card"
+            data-component-variant="interactive"
+            aria-pressed="${isSel}"
+            onclick="focusFace(${lv.id})"
+            class="flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest border ${borderCls} rounded-md p-3 text-left cursor-pointer transition-colors duration-state-change"
+          >
+            <div class="flex items-center gap-3 min-w-0">
+              ${buildLevelTile(lv, lang, true)}
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">${lv.titleTj}</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">${lv.code}</span>
+                </div>
+                <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant truncate">${lv.shortMeaningTj}</div>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] shrink-0 ${iconCls}" aria-hidden="true">${iconName}</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function setLanguage(iso) {
+      activeLangCode = iso;
+      renderLangSwitcher();
+      renderCubeFaces();
+      renderSelectedInfo();
+      renderQuickGrid();
+    }
+
+    let spinPhase = 0;
+    let lastFrameTime = 0;
+
+    function animateCube(ts) {
+      if (!lastFrameTime) lastFrameTime = ts;
+      const dt = Math.min(ts - lastFrameTime, 50) / 1000;
+      lastFrameTime = ts;
+
+      if (autoSpin) {
+        spinPhase += dt;
+        rotY = (rotY + dt * 18) % 360;
+        rotX = Math.sin(spinPhase * 0.55) * 76;
+        const floatY = Math.sin(spinPhase * 1.1) * 4;
+        document.getElementById("level-cube").style.transform =
+          `translateY(${floatY.toFixed(2)}px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+        const shadowEl = document.querySelector(".cube-shadow");
+        if (shadowEl) {
+          const s = 1 - floatY * 0.012;
+          shadowEl.style.transform = `scaleX(${s.toFixed(3)})`;
+          shadowEl.style.opacity = (0.88 - floatY * 0.025).toFixed(2);
+        }
+      }
+      requestAnimationFrame(animateCube);
+    }
+
+    function triggerLevelAnim() {
+      const badge = document.getElementById("selected-level-badge");
+      const meaning = document.getElementById("selected-level-meaning");
+      if (badge) {
+        badge.classList.remove("level-pop");
+        void badge.offsetWidth;
+        badge.classList.add("level-pop");
+      }
+      if (meaning) {
+        meaning.classList.remove("level-slide");
+        void meaning.offsetWidth;
+        meaning.classList.add("level-slide");
+      }
+    }
+
+    function focusFace(id) {
+      selectedFace = id;
+      autoSpin = false;
+      updateSpinButton();
+      const cube = document.getElementById("level-cube");
+      cube.classList.remove("is-spinning");
+      void cube.offsetWidth;
+      const lv = LEVELS[id];
+      const deltaY = ((lv.ry - rotY + 540) % 360) - 180;
+      rotX = lv.rx;
+      rotY = rotY + deltaY;
+      cube.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+      triggerLevelAnim();
+      const shadowEl = document.querySelector(".cube-shadow");
+      if (shadowEl) {
+        shadowEl.style.transform = "scaleX(1)";
+        shadowEl.style.opacity = "0.9";
+      }
+      renderSelectedInfo();
+      renderQuickGrid();
+      renderStageDots();
+    }
+
+    function stepFace(delta) {
+      const nextId = (selectedFace + delta + LEVELS.length) % LEVELS.length;
+      focusFace(nextId);
+    }
+
+    function updateSpinButton() {
+      document.getElementById("spin-icon").textContent = autoSpin ? "pause" : "play_arrow";
+      document.getElementById("spin-label").textContent = autoSpin ? "Таваққуф" : "Гардиш";
+    }
+
+    function toggleAutoSpin() {
+      autoSpin = !autoSpin;
+      const cube = document.getElementById("level-cube");
+      if (autoSpin) {
+        cube.classList.add("is-spinning");
+      } else {
+        cube.classList.remove("is-spinning");
+      }
+      updateSpinButton();
+    }
+
+    document.getElementById("confirm-level-btn").addEventListener("click", () => {
+      const lv = LEVELS[selectedFace];
+      try {
+        localStorage.setItem("zabonomuz_target_lang", "fr");
+        localStorage.setItem("zabonomuz_speech_lang", "fr");
+        localStorage.setItem("zabonomuz_level", lv.code);
+      } catch (e) {}
+      const btnText = document.getElementById("confirm-btn-text");
+      btnText.textContent = `Сатҳи ${lv.code} интихоб шуд ✓`;
+      document.body.style.transition = "opacity 260ms ease, transform 260ms ease";
+      document.body.style.opacity = "0";
+      document.body.style.transform = "scale(0.985)";
+      setTimeout(() => {
+        window.location.href = "../orbit-topics-desktop/OrbitTopicsDesktop.html";
+      }, 260);
+    });
+
+    const cubeEl = document.getElementById("level-cube");
+    let isDragging = false;
+    let dragMoved = false;
+    let startX = 0, startY = 0;
+
+    cubeEl.addEventListener("pointerdown", (e) => {
+      isDragging = true;
+      dragMoved = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      autoSpin = false;
+      updateSpinButton();
+      cubeEl.classList.add("is-spinning");
+    });
+
+    window.addEventListener("pointermove", (e) => {
+      if (!isDragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) dragMoved = true;
+      rotY += dx * 0.6;
+      rotX = Math.max(-88, Math.min(88, rotX - dy * 0.6));
+      startX = e.clientX;
+      startY = e.clientY;
+      cubeEl.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+    });
+
+    window.addEventListener("pointerup", () => {
+      if (!isDragging) return;
+      isDragging = false;
+      if (!dragMoved) {
+        stepFace(1);
+      }
+    });
+
+    renderLangSwitcher();
+    renderCubeFaces();
+    renderSelectedInfo();
+    renderQuickGrid();
+    renderStageDots();
+    requestAnimationFrame(animateCube);
+  </script>
+
+
+</body></html>

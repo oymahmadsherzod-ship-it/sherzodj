@@ -1,0 +1,344 @@
+.teacher-page .cube-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.teacher-page .cube-card-head h2,
+.teacher-page #mentors-list-heading {
+  margin: 0;
+  font-family: "PT Serif", "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 28px;
+}
+
+.teacher-page .cube-card-head p,
+.teacher-page .kicker,
+.teacher-page #selected-mentor-sub,
+.teacher-page .field-label,
+.teacher-page .speech-lang-head {
+  margin: 0;
+  color: var(--on-surface-variant);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+}
+
+.spin-btn,
+.speak-btn,
+.ask-btn,
+.speak-icon-btn {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.spin-btn {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.orbit-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 12px 20px;
+  background: radial-gradient(circle at 50% 48%, #ffffff 0%, #f7faf8 60%, #e7efea 100%);
+}
+
+.orbit-arena {
+  position: relative;
+  width: min(344px, 100%);
+  height: 230px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+
+.orbit-arena:active {
+  cursor: grabbing;
+}
+
+.orbit-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.ring-ground-shadow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 280px;
+  height: 280px;
+  margin-left: -140px;
+  margin-top: -120px;
+  border-radius: 9999px;
+  transform: rotateX(62deg);
+  background: radial-gradient(ellipse at center, rgb(15 23 66 / 16%) 0%, rgb(15 23 66 / 6%) 52%, rgb(15 23 66 / 0%) 74%);
+  filter: blur(9px);
+  pointer-events: none;
+}
+
+.orbit-node,
+.orb-cast-shadow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+
+.orbit-node {
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  margin-top: -22px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.orbit-node img,
+.mentor-face,
+.mentor-card-face {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 9999px;
+}
+
+.orbit-node.is-selected img {
+  box-shadow: 0 0 0 3px var(--primary);
+}
+
+.orb-cast-shadow {
+  width: 32px;
+  height: 10px;
+  margin-left: -16px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: radial-gradient(ellipse at center, rgb(15 23 66 / 34%) 0%, rgb(15 23 66 / 0%) 78%);
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+.speech-bubble {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--outline-variant);
+  border-radius: 12px;
+  background: var(--surface-lowest);
+}
+
+#speech-text {
+  margin: 0;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.speak-btn,
+.ask-btn {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+#dock-counter {
+  font-family: "Spline Sans Mono", ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.mentor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.mentor-card-top,
+.ask-row,
+.speech-lang-head,
+.lang-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mentor-face {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+#selected-mentor-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.speak-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
+}
+
+.mentor-desc {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--surface-low);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.teacher-page input,
+.teacher-page select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--outline-variant);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--on-surface);
+  font: inherit;
+  font-size: 14px;
+}
+
+.ask-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.speech-lang-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--outline-variant);
+}
+
+.speech-lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.lang-pill {
+  padding: 4px 10px;
+  border: 1px solid var(--outline-variant);
+  border-radius: 9999px;
+  background: var(--surface-low);
+  color: var(--on-surface);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-pill.is-active {
+  border-color: var(--primary);
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
+}
+
+.mentors-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.mentor-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--outline-variant);
+  border-radius: 12px;
+  background: var(--surface-lowest);
+  color: var(--on-surface);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.mentor-option.is-selected {
+  border-color: var(--primary);
+  background: rgb(197 230 225 / 40%);
+}
+
+.mentor-card-face {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.mentor-option strong,
+.mentor-option span {
+  display: block;
+}
+
+.mentor-option span {
+  color: var(--on-surface-variant);
+  font-size: 12px;
+}
+
+.count-badge {
+  font-family: "Spline Sans Mono", ui-monospace, monospace;
+  font-size: 12px;
+  color: var(--primary);
+}
+
+@media (min-width: 960px) {
+  .orbit-arena {
+    width: 520px;
+    height: 320px;
+  }
+
+  .ring-ground-shadow {
+    width: 460px;
+    height: 460px;
+    margin-left: -230px;
+    margin-top: -200px;
+  }
+
+  .mentors-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .teacher-page .faces-section {
+    padding: 24px;
+    background: var(--surface-lowest);
+    border: 1px solid var(--outline-variant);
+    border-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-node {
+    transition: none;
+  }
+}

@@ -1,0 +1,639 @@
+<!DOCTYPE html><html lang="tg"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Танзимоти барнома — ЗабонОмӯз (Веб)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0F766E',
+        'light-primary': '#005C55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F766E',
+        'light-on-primary-container': '#A3FAEF',
+        'light-secondary': '#466460',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5E6E1',
+        'light-on-secondary-container': '#4A6864',
+        'light-tertiary': '#7F4025',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#9C573A',
+        'light-on-tertiary-container': '#FFE5DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEFED',
+        'light-surface-container-high': '#E5E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BDC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#80D5CB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#80D5CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0F766E',
+        'dark-on-primary-container': '#A3FAEF',
+        'dark-secondary': '#ACCDC8',
+        'dark-on-secondary': '#173532',
+        'dark-secondary-container': '#304E4B',
+        'dark-on-secondary-container': '#9EBFBA',
+        'dark-tertiary': '#FFB598',
+        'dark-on-tertiary': '#552007',
+        'dark-tertiary-container': '#9C573A',
+        'dark-on-tertiary-container': '#FFE5DB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3E4947',
+        'dark-on-surface-variant': '#BDC9C6',
+        'dark-outline': '#889391',
+        'dark-outline-variant': '#3E4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#006A63',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+        'flag-hover': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'flag-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'flag-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes flagWave {
+      0%, 100% { transform: perspective(120px) rotateY(0deg) scale(1); }
+      50% { transform: perspective(120px) rotateY(-8deg) scale(1.07); }
+    }
+
+    @keyframes flagSheen {
+      0% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+      40% { opacity: 0.35; }
+      100% { transform: translateX(140%) skewX(-18deg); opacity: 0; }
+    }
+
+    .flag-tile {
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lang-card:hover .flag-tile,
+    .lang-card[aria-pressed="true"] .flag-tile {
+      animation: flagWave 2.2s ease-in-out infinite;
+    }
+
+    .lang-card:hover .flag-sheen,
+    .lang-card[aria-pressed="true"] .flag-sheen {
+      animation: flagSheen 1.8s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lang-card:hover .flag-tile,
+      .lang-card[aria-pressed="true"] .flag-tile,
+      .lang-card:hover .flag-sheen,
+      .lang-card[aria-pressed="true"] .flag-sheen {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Desktop Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+          </div>
+          <div class="min-w-0">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Танзимоти барнома</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Интихоби забони барнома аз 120 забони байналмилалӣ</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="selectLanguage(&#39;TJ&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Барқарорсозӣ</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Захира кардан</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Responsive Grid -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg lg:py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left Sidebar: Active Language & App Preferences -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-lg lg:sticky lg:top-28">
+        <!-- Active Language Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-md">
+            <div class="min-w-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Забони фаъол</p>
+              <h2 id="active-country-name" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-1 truncate">Тоҷикистон</h2>
+              <p id="active-lang-name" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant truncate">Тоҷикӣ — Забони асосии барнома</p>
+            </div>
+            <div id="active-flag-preview" class="shrink-0"></div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-xs p-1 bg-light-surface-container-low rounded">
+            <button type="button" id="mode-ui-btn" class="py-2 px-2 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Забони барнома</span>
+            </button>
+            <button type="button" id="mode-learn-btn" class="py-2 px-2 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Забони омӯзиш</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Additional Settings Toggles -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Танзимоти умумӣ</h3>
+
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-gutter-md min-h-[48px] cursor-pointer">
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Талаффузи овозӣ</span>
+              <span data-design-text-token="body-md" id="d-toggle-desc-1" class="font-body text-body-md text-light-on-surface-variant">Пахши садои калимаҳо</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-describedby="d-toggle-desc-1" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-light-primary transition-colors duration-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-primary transition-transform duration-state-change"></span>
+            </button>
+          </label>
+
+          <div class="border-t border-light-outline-variant"></div>
+
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-gutter-md min-h-[48px] cursor-pointer">
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Ёдоварии ҳаррӯза</span>
+              <span data-design-text-token="body-md" id="d-toggle-desc-2" class="font-body text-body-md text-light-on-surface-variant">Огоҳинома соати 09:00</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-describedby="d-toggle-desc-2" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-light-primary transition-colors duration-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-primary transition-transform duration-state-change"></span>
+            </button>
+          </label>
+
+          <div class="border-t border-light-outline-variant"></div>
+
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-gutter-md min-h-[48px] cursor-pointer">
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Луғати офлайн</span>
+              <span data-design-text-token="body-md" id="d-toggle-desc-3" class="font-body text-body-md text-light-on-surface-variant">Дарсҳо бе интернет</span>
+            </div>
+            <button type="button" role="switch" aria-checked="false" aria-describedby="d-toggle-desc-3" onclick="toggleSwitch(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-light-outline-variant transition-colors duration-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 translate-x-0 rounded-full bg-light-surface-container-lowest transition-transform duration-state-change"></span>
+            </button>
+          </label>
+        </article>
+      </aside>
+
+      <!-- Right Content: 120 International Languages Grid -->
+      <section aria-labelledby="desktop-languages-heading" class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 id="desktop-languages-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">120 забони байналмилалӣ</h2>
+            <span id="lang-count-badge" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">120 / 120</span>
+          </div>
+
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="return false;" class="relative flex items-center w-full sm:w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-md px-gutter-md py-2 focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary/20 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] mr-2 shrink-0" aria-hidden="true">search</span>
+            <input id="lang-search-input" type="search" aria-label="Ҷустуҷӯи давлат ё забон" placeholder="Ҷустуҷӯи давлат ё забон..." class="w-full bg-transparent border-none p-0 text-body-md font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          </form>
+        </div>
+
+        <!-- Regional Filter Chips -->
+        <div id="region-filters" class="flex flex-wrap items-center gap-gutter-sm">
+          <button data-region="all" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ҳама (120)</span>
+          </button>
+          <button data-region="asia" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Осиё</span>
+          </button>
+          <button data-region="europe" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Аврупо</span>
+          </button>
+          <button data-region="americas" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Амрико</span>
+          </button>
+          <button data-region="africa" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Африқо</span>
+          </button>
+          <button data-region="oceania" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Уқёнусия</span>
+          </button>
+        </div>
+
+        <!-- 2-Column Responsive Language Grid -->
+        <div id="languages-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm items-stretch"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const LANGUAGES = [
+      ["TJ", "Тоҷикистон", "Тоҷикӣ", "Тоҷикӣ", "asia", "h3", "#CC0000", "#FFFFFF", "#006600"],
+      ["GB", "Британияи Кабир", "English", "Англисӣ", "europe", "cross", "#012169", "#FFFFFF", "#C8102E"],
+      ["US", "ИМА", "English (US)", "Англисӣ (ИМА)", "americas", "canton", "#B22234", "#FFFFFF", "#3C3B6E"],
+      ["RU", "Русия", "Русский", "Русӣ", "europe", "h3", "#FFFFFF", "#0039A6", "#D52B1E"],
+      ["DE", "Олмон", "Deutsch", "Олмонӣ", "europe", "h3", "#000000", "#DD0000", "#FFCE00"],
+      ["FR", "Фаронса", "Français", "Фаронсавӣ", "europe", "v3", "#0055A4", "#FFFFFF", "#EF4135"],
+      ["ES", "Испания", "Español", "Испанӣ", "europe", "h3", "#AA151B", "#F1BF00", "#AA151B"],
+      ["IT", "Италия", "Italiano", "Итолиёвӣ", "europe", "v3", "#009246", "#FFFFFF", "#CE2B37"],
+      ["CN", "Чин", "中文", "Чинӣ", "asia", "canton", "#DE2910", "#DE2910", "#FFDE00"],
+      ["JP", "Ҷопон", "日本語", "Ҷопонӣ", "asia", "circle", "#FFFFFF", "#BC002D", "#FFFFFF"],
+      ["KR", "Кореяи Ҷанубӣ", "한국어", "Кореягӣ", "asia", "circle", "#FFFFFF", "#CD2E3A", "#0047A0"],
+      ["SA", "Арабистони Саудӣ", "العربية", "Арабӣ", "asia", "solid", "#006C35", "#FFFFFF", "#006C35"],
+      ["TR", "Туркия", "Türkçe", "Туркӣ", "asia", "circle", "#E30A17", "#FFFFFF", "#E30A17"],
+      ["IR", "Эрон", "فارسی", "Форсӣ", "asia", "h3", "#239F40", "#FFFFFF", "#DA0000"],
+      ["AF", "Афғонистон", "دری / پښتو", "Дарӣ / Пашту", "asia", "v3", "#000000", "#D32011", "#007A36"],
+      ["UZ", "Ӯзбекистон", "Oʻzbekcha", "Ӯзбекӣ", "asia", "h3", "#0099B5", "#FFFFFF", "#1EB53A"],
+      ["KZ", "Қазоқистон", "Қазақша", "Қазоқӣ", "asia", "solid", "#00AFCA", "#FEC50C", "#00AFCA"],
+      ["KG", "Қирғизистон", "Кыргызча", "Қирғизӣ", "asia", "circle", "#E8112D", "#FFEF00", "#E8112D"],
+      ["TM", "Туркманистон", "Türkmençe", "Туркманӣ", "asia", "vstripe", "#00843D", "#D22630", "#FFFFFF"],
+      ["AZ", "Озарбойҷон", "Azərbaycanca", "Озарбойҷонӣ", "asia", "h3", "#00B5E2", "#EF3340", "#509E2F"],
+      ["IN", "Ҳиндустон", "हिन्दी", "Ҳиндӣ", "asia", "h3", "#FF9933", "#FFFFFF", "#138808"],
+      ["PK", "Покистон", "اردو", "Урду", "asia", "vstripe", "#01411C", "#FFFFFF", "#01411C"],
+      ["BD", "Бангладеш", "বাংলা", "Бенгалӣ", "asia", "circle", "#006A4E", "#F42A41", "#006A4E"],
+      ["ID", "Индонезия", "Bahasa Indonesia", "Индонезӣ", "asia", "h2", "#FF0000", "#FFFFFF", "#FF0000"],
+      ["MY", "Малайзия", "Bahasa Melayu", "Малайӣ", "asia", "canton", "#CC0001", "#FFFFFF", "#010066"],
+      ["TH", "Таиланд", "ไทย", "Тайландӣ", "asia", "h3", "#A51931", "#FFFFFF", "#2D2A4A"],
+      ["VN", "Ветнам", "Tiếng Việt", "Ветнамӣ", "asia", "circle", "#DA251D", "#FFFF00", "#DA251D"],
+      ["PH", "Филиппин", "Filipino", "Филиппинӣ", "asia", "h2", "#0038A8", "#CE1126", "#FCD116"],
+      ["PT", "Португалия", "Português", "Португалӣ", "europe", "vstripe", "#006600", "#FF0000", "#FFFF00"],
+      ["BR", "Бразилия", "Português (BR)", "Португалӣ (БР)", "americas", "circle", "#009C3B", "#FFDF00", "#002776"],
+      ["NL", "Нидерланд", "Nederlands", "Ҳолландӣ", "europe", "h3", "#AE1C28", "#FFFFFF", "#21468B"],
+      ["PL", "Полша", "Polski", "Лаҳистонӣ", "europe", "h2", "#FFFFFF", "#DC143C", "#FFFFFF"],
+      ["UA", "Украина", "Українська", "Украинӣ", "europe", "h2", "#0057B7", "#FFD700", "#0057B7"],
+      ["SE", "Шветсия", "Svenska", "Шведӣ", "europe", "cross", "#006AA7", "#FECC00", "#006AA7"],
+      ["NO", "Норвегия", "Norsk", "Норвегӣ", "europe", "cross", "#BA0C2F", "#FFFFFF", "#00205B"],
+      ["DK", "Дания", "Dansk", "Даниягӣ", "europe", "cross", "#C8102E", "#FFFFFF", "#C8102E"],
+      ["FI", "Финландия", "Suomi", "Финӣ", "europe", "cross", "#FFFFFF", "#003580", "#FFFFFF"],
+      ["GR", "Юнон", "Ελληνικά", "Юнонӣ", "europe", "canton", "#0D5EAF", "#FFFFFF", "#0D5EAF"],
+      ["CZ", "Чехия", "Čeština", "Чехӣ", "europe", "h2", "#FFFFFF", "#D7141A", "#11457E"],
+      ["RO", "Руминия", "Română", "Руминӣ", "europe", "v3", "#002B7F", "#FCD116", "#CE1126"],
+      ["HU", "Маҷористон", "Magyar", "Маҷорӣ", "europe", "h3", "#CE2939", "#FFFFFF", "#477050"],
+      ["AT", "Австрия", "Deutsch (AT)", "Олмонӣ (АТ)", "europe", "h3", "#ED2939", "#FFFFFF", "#ED2939"],
+      ["CH", "Швейтсария", "Deutsch / Français", "Швейтсарӣ", "europe", "cross", "#DA291C", "#FFFFFF", "#DA291C"],
+      ["BE", "Белгия", "Nederlands / FR", "Белгиягӣ", "europe", "v3", "#000000", "#FAE042", "#ED2939"],
+      ["IE", "Ирландия", "Gaeilge", "Ирландӣ", "europe", "v3", "#169B62", "#FFFFFF", "#FF883E"],
+      ["IS", "Исландия", "Íslenska", "Исландӣ", "europe", "cross", "#02529C", "#FFFFFF", "#DC1E35"],
+      ["SK", "Словакия", "Slovenčina", "Словакӣ", "europe", "h3", "#FFFFFF", "#0B4EA2", "#EE1C25"],
+      ["BG", "Булғористон", "Български", "Булғорӣ", "europe", "h3", "#FFFFFF", "#00966E", "#D62612"],
+      ["RS", "Сербия", "Српски", "Сербӣ", "europe", "h3", "#C6363C", "#0C4076", "#FFFFFF"],
+      ["HR", "Хорватия", "Hrvatski", "Хорватӣ", "europe", "h3", "#FF0000", "#FFFFFF", "#171796"],
+      ["SI", "Словения", "Slovenščina", "Словенӣ", "europe", "h3", "#FFFFFF", "#005DA4", "#ED1C24"],
+      ["LT", "Литва", "Lietuvių", "Литвонӣ", "europe", "h3", "#FDB913", "#006A44", "#C1272D"],
+      ["LV", "Латвия", "Latviešu", "Латвиягӣ", "europe", "h3", "#9E3039", "#FFFFFF", "#9E3039"],
+      ["EE", "Эстония", "Eesti", "Эстонӣ", "europe", "h3", "#0072CE", "#000000", "#FFFFFF"],
+      ["BY", "Беларус", "Беларуская", "Беларусӣ", "europe", "h2", "#D22730", "#009739", "#FFFFFF"],
+      ["MD", "Молдова", "Română (MD)", "Молдовӣ", "europe", "v3", "#003DA5", "#FFD200", "#CC092F"],
+      ["GE", "Гурҷистон", "ქართული", "Гурҷӣ", "asia", "cross", "#FFFFFF", "#FF0000", "#FFFFFF"],
+      ["AM", "Арманистон", "Հայերեն", "Арманӣ", "asia", "h3", "#D90012", "#0033A0", "#F2A800"],
+      ["IL", "Исроил", "עברית", "Ибрӣ", "asia", "h3", "#FFFFFF", "#0038B8", "#FFFFFF"],
+      ["AE", "Имороти Муттаҳида", "العربية (AE)", "Арабӣ (ИМ)", "asia", "vstripe", "#FF0000", "#00732F", "#000000"],
+      ["EG", "Миср", "العربية (EG)", "Арабӣ (Миср)", "africa", "h3", "#CE1126", "#FFFFFF", "#000000"],
+      ["MA", "Марокаш", "العربية / Amazigh", "Марокашӣ", "africa", "circle", "#C1272D", "#006233", "#C1272D"],
+      ["DZ", "Алҷазоир", "العربية (DZ)", "Алҷазоирӣ", "africa", "v2", "#006233", "#FFFFFF", "#D21034"],
+      ["TN", "Тунис", "العربية (TN)", "Тунисӣ", "africa", "circle", "#E70013", "#FFFFFF", "#E70013"],
+      ["NG", "Нигерия", "Hausa / Yoruba", "Нигериягӣ", "africa", "v3", "#008751", "#FFFFFF", "#008751"],
+      ["KE", "Кения", "Kiswahili", "Суахилӣ", "africa", "h3", "#000000", "#BB0000", "#006600"],
+      ["TZ", "Танзания", "Kiswahili (TZ)", "Суахилӣ (ТЗ)", "africa", "diag", "#1EB53A", "#FCD116", "#00A3DD"],
+      ["ET", "Эфиопия", "አማርኛ", "Амҳарӣ", "africa", "h3", "#078930", "#FCDD09", "#DA121A"],
+      ["ZA", "Африқои Ҷанубӣ", "isiZulu / Afrikaans", "Африқои Ҷанубӣ", "africa", "h3", "#E03C31", "#007749", "#001489"],
+      ["GH", "Гана", "Akan / Twi", "Ганагӣ", "africa", "h3", "#CF0921", "#FCD116", "#006B3F"],
+      ["SN", "Сенегал", "Wolof / Français", "Сенегалӣ", "africa", "v3", "#00853F", "#FDEF42", "#E31B23"],
+      ["CA", "Канада", "English / Français", "Канадагӣ", "americas", "v3", "#FF0000", "#FFFFFF", "#FF0000"],
+      ["MX", "Мексика", "Español (MX)", "Испанӣ (МХ)", "americas", "v3", "#006847", "#FFFFFF", "#CE1126"],
+      ["AR", "Аргентина", "Español (AR)", "Испанӣ (АР)", "americas", "h3", "#74ACDF", "#FFFFFF", "#74ACDF"],
+      ["CO", "Колумбия", "Español (CO)", "Испанӣ (КО)", "americas", "h3", "#FCD116", "#003893", "#CE1126"],
+      ["CL", "Чили", "Español (CL)", "Испанӣ (ЧЛ)", "americas", "canton", "#FFFFFF", "#D52B1E", "#0039A6"],
+      ["PE", "Перу", "Español / Quechua", "Перугӣ", "americas", "v3", "#D91023", "#FFFFFF", "#D91023"],
+      ["VE", "Венесуэла", "Español (VE)", "Венесуэлӣ", "americas", "h3", "#CF142B", "#00247D", "#FFCC00"],
+      ["CU", "Куба", "Español (CU)", "Кубагӣ", "americas", "canton", "#002A8F", "#FFFFFF", "#CF142B"],
+      ["AU", "Австралия", "English (AU)", "Англисӣ (АУ)", "oceania", "canton", "#00008B", "#FFFFFF", "#FF0000"],
+      ["NZ", "Зеландияи Нав", "English / Māori", "Маорӣ / Англисӣ", "oceania", "canton", "#00247D", "#FFFFFF", "#CC142B"],
+      ["FJ", "Фиҷи", "Vosa Vakaviti", "Фиҷӣ", "oceania", "canton", "#68BFE5", "#FFFFFF", "#CF142B"],
+      ["PG", "Папуа Гвинеяи Нав", "Tok Pisin", "Ток Писин", "oceania", "diag", "#000000", "#CE1126", "#FCD116"],
+      ["MN", "Муғулистон", "Монгол", "Муғулӣ", "asia", "v3", "#C4272F", "#015197", "#C4272F"],
+      ["NP", "Непал", "नेपाली", "Непалӣ", "asia", "solid", "#DC143C", "#003893", "#FFFFFF"],
+      ["LK", "Шри-Ланка", "සිංහල", "Синҳалӣ", "asia", "vstripe", "#8D153A", "#EB7400", "#00534E"],
+      ["MM", "Мянма", "မြန်မာစာ", "Бирмагӣ", "asia", "h3", "#FECB00", "#34B233", "#EA2839"],
+      ["KH", "Камбоҷа", "ភាសាខ្មែរ", "Кхмерӣ", "asia", "h3", "#032EA1", "#E00025", "#032EA1"],
+      ["LA", "Лаос", "ລາວ", "Лаосӣ", "asia", "h3", "#CE1126", "#002868", "#CE1126"],
+      ["SG", "Сингапур", "English / 华语", "Сингапурӣ", "asia", "h2", "#EF3340", "#FFFFFF", "#EF3340"],
+      ["TW", "Тайван", "繁體中文", "Чинии анъанавӣ", "asia", "canton", "#FE0000", "#000095", "#FFFFFF"],
+      ["HK", "Ҳонгконг", "粵語", "Кантонӣ", "asia", "circle", "#DE2910", "#FFFFFF", "#DE2910"],
+      ["IQ", "Ироқ", "العربية / کوردی", "Арабӣ / Курдӣ", "asia", "h3", "#CE1126", "#FFFFFF", "#000000"],
+      ["JO", "Урдун", "العربية (JO)", "Урдунӣ", "asia", "h3", "#000000", "#FFFFFF", "#007A3D"],
+      ["LB", "Лубнон", "العربية (LB)", "Лубнонӣ", "asia", "h3", "#ED1C24", "#FFFFFF", "#ED1C24"],
+      ["SY", "Сурия", "العربية (SY)", "Суриягӣ", "asia", "h3", "#CE1126", "#FFFFFF", "#000000"],
+      ["QA", "Қатар", "العربية (QA)", "Қатарӣ", "asia", "vstripe", "#8A1538", "#FFFFFF", "#8A1538"],
+      ["KW", "Кувайт", "العربية (KW)", "Кувайтӣ", "asia", "h3", "#007A3D", "#FFFFFF", "#CE1126"],
+      ["OM", "Уммон", "العربية (OM)", "Уммонӣ", "asia", "vstripe", "#DB161B", "#FFFFFF", "#008000"],
+      ["BH", "Баҳрайн", "العربية (BH)", "Баҳрайнӣ", "asia", "vstripe", "#CE1126", "#FFFFFF", "#CE1126"],
+      ["YE", "Яман", "العربية (YE)", "Яманӣ", "asia", "h3", "#CE1126", "#FFFFFF", "#000000"],
+      ["AL", "Албания", "Shqip", "Албанӣ", "europe", "circle", "#E41E20", "#000000", "#E41E20"],
+      ["MK", "Македонияи Шимолӣ", "Македонски", "Македонӣ", "europe", "circle", "#D20000", "#FFE600", "#D20000"],
+      ["BA", "Босния ва Ҳерсеговина", "Bosanski", "Босниягӣ", "europe", "diag", "#002395", "#FECB00", "#FFFFFF"],
+      ["ME", "Черногория", "Crnogorski", "Черногорӣ", "europe", "solid", "#C40308", "#D4AF37", "#C40308"],
+      ["LU", "Люксембург", "Lëtzebuergesch", "Люксембургӣ", "europe", "h3", "#EA141D", "#FFFFFF", "#51ADDA"],
+      ["MT", "Малта", "Malti", "Малтагӣ", "europe", "v2", "#FFFFFF", "#CF142B", "#FFFFFF"],
+      ["CY", "Кипр", "Ελληνικά / Türkçe", "Кипрӣ", "europe", "circle", "#FFFFFF", "#D57800", "#4E5B31"],
+      ["EC", "Эквадор", "Español (EC)", "Эквадорӣ", "americas", "h3", "#FFD100", "#034EA2", "#ED1C24"],
+      ["BO", "Боливия", "Español / Aymara", "Боливиягӣ", "americas", "h3", "#D52B1E", "#F9E300", "#007934"],
+      ["PY", "Парагвай", "Español / Guaraní", "Парагвайӣ", "americas", "h3", "#D52B1E", "#FFFFFF", "#0038A8"],
+      ["UY", "Уругвай", "Español (UY)", "Уругвайӣ", "americas", "canton", "#FFFFFF", "#0038A8", "#FCD116"],
+      ["CR", "Коста-Рика", "Español (CR)", "Коста-Рикагӣ", "americas", "h3", "#002B7F", "#FFFFFF", "#CE1126"],
+      ["PA", "Панама", "Español (PA)", "Панамагӣ", "americas", "canton", "#FFFFFF", "#D21034", "#005293"],
+      ["DO", "Ҷумҳурии Доминикан", "Español (DO)", "Доминиканӣ", "americas", "cross", "#002D62", "#FFFFFF", "#CE1126"],
+      ["GT", "Гватемала", "Español (GT)", "Гватемалӣ", "americas", "v3", "#4997D0", "#FFFFFF", "#4997D0"],
+      ["HN", "Ҳондурас", "Español (HN)", "Ҳондурасӣ", "americas", "h3", "#00BCE4", "#FFFFFF", "#00BCE4"],
+      ["UG", "Уганда", "Luganda / Swahili", "Угандагӣ", "africa", "h3", "#000000", "#FCDC04", "#D90000"],
+      ["RW", "Руанда", "Kinyarwanda", "Руандагӣ", "africa", "h3", "#00A1DE", "#FAD201", "#20603D"],
+      ["MG", "Мадагаскар", "Malagasy", "Малагасӣ", "africa", "vstripe", "#FFFFFF", "#FC3D32", "#007E3A"]
+    ];
+
+    let selectedIso = "TJ";
+    let activeRegion = "all";
+    let searchQuery = "";
+    let activeMode = "ui";
+
+    function buildFlagSvg(lang, sizeClass) {
+      const [, , , , , pat, c1, c2, c3] = lang;
+      let shapes = "";
+      if (pat === "h3") {
+        shapes = `<rect width="36" height="8" y="0" fill="${c1}"/><rect width="36" height="8" y="8" fill="${c2}"/><rect width="36" height="8" y="16" fill="${c3}"/>`;
+      } else if (pat === "h2") {
+        shapes = `<rect width="36" height="12" y="0" fill="${c1}"/><rect width="36" height="12" y="12" fill="${c2}"/>`;
+      } else if (pat === "v3") {
+        shapes = `<rect width="12" height="24" x="0" fill="${c1}"/><rect width="12" height="24" x="12" fill="${c2}"/><rect width="12" height="24" x="24" fill="${c3}"/>`;
+      } else if (pat === "v2") {
+        shapes = `<rect width="18" height="24" x="0" fill="${c1}"/><rect width="18" height="24" x="18" fill="${c2}"/>`;
+      } else if (pat === "vstripe") {
+        shapes = `<rect width="36" height="24" fill="${c1}"/><rect width="10" height="24" x="0" fill="${c2}"/><circle cx="5" cy="12" r="2.2" fill="${c3}"/>`;
+      } else if (pat === "cross") {
+        shapes = `<rect width="36" height="24" fill="${c1}"/><rect width="36" height="5" y="9.5" fill="${c2}"/><rect width="5" height="24" x="11" fill="${c2}"/><rect width="36" height="2.5" y="10.75" fill="${c3}"/><rect width="2.5" height="24" x="12.25" fill="${c3}"/>`;
+      } else if (pat === "canton") {
+        shapes = `<rect width="36" height="24" fill="${c1}"/><rect width="36" height="4" y="4" fill="${c2}"/><rect width="36" height="4" y="12" fill="${c2}"/><rect width="36" height="4" y="20" fill="${c2}"/><rect width="16" height="13" x="0" y="0" fill="${c3}"/><circle cx="8" cy="6.5" r="2.5" fill="${c2}"/>`;
+      } else if (pat === "circle") {
+        shapes = `<rect width="36" height="24" fill="${c1}"/><circle cx="18" cy="12" r="6" fill="${c2}"/>`;
+      } else if (pat === "diag") {
+        shapes = `<rect width="36" height="24" fill="${c1}"/><polygon points="0,24 36,0 36,24" fill="${c3}"/><polygon points="0,20 30,0 36,0 36,4 6,24 0,24" fill="${c2}"/>`;
+      } else {
+        shapes = `<rect width="36" height="24" fill="${c1}"/><rect width="16" height="4" x="10" y="10" rx="2" fill="${c2}"/>`;
+      }
+
+      return `
+        <div class="flag-tile relative overflow-hidden rounded-sm border border-light-outline-variant shrink-0 ${sizeClass || 'w-11 h-7'}">
+          <svg viewBox="0 0 36 24" class="w-full h-full block" aria-hidden="true">
+            ${shapes}
+          </svg>
+          <div class="flag-sheen pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-light-surface-container-lowest/40 opacity-0"></div>
+        </div>
+      `;
+    }
+
+    function renderActivePreview() {
+      const item = LANGUAGES.find(l => l[0] === selectedIso) || LANGUAGES[0];
+      document.getElementById("active-country-name").textContent = item[1];
+      const suffix = activeMode === "ui" ? "Забони асосии барнома" : "Забони омӯзиш";
+      document.getElementById("active-lang-name").textContent = `${item[2]} (${item[3]}) — ${suffix}`;
+      document.getElementById("active-flag-preview").innerHTML = buildFlagSvg(item, "w-14 h-9");
+    }
+
+    function renderLanguages() {
+      const grid = document.getElementById("languages-grid");
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = LANGUAGES.filter(l => {
+        const matchesRegion = activeRegion === "all" || l[4] === activeRegion;
+        const matchesSearch = !q ||
+          l[0].toLowerCase().includes(q) ||
+          l[1].toLowerCase().includes(q) ||
+          l[2].toLowerCase().includes(q) ||
+          l[3].toLowerCase().includes(q);
+        return matchesRegion && matchesSearch;
+      });
+
+      document.getElementById("lang-count-badge").textContent = `${filtered.length} / ${LANGUAGES.length}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="sm:col-span-2 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg text-center">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ягон забон ёфт нашуд. Луғат ё минтақаро тағйир диҳед.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(lang => {
+        const [iso, countryTj, langNative, langTj] = lang;
+        const isSelected = iso === selectedIso;
+        const borderClass = isSelected
+          ? "border-light-primary ring-2 ring-light-primary/20"
+          : "border-light-outline-variant hover:border-light-primary";
+        const iconName = isSelected ? "check_circle" : "radio_button_unchecked";
+        const iconClass = isSelected ? "text-light-primary" : "text-light-on-surface-variant";
+
+        return `
+          <div
+            role="button"
+            tabindex="0"
+            aria-pressed="${isSelected}"
+            data-iso="${iso}"
+            data-component-id="card-interactive-2"
+            data-component-type="card"
+            data-component-variant="interactive"
+            onclick="selectLanguage('${iso}')"
+            class="lang-card h-full flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest border rounded-md p-3 cursor-pointer transition-colors duration-state-change ease-state-change ${borderClass}"
+          >
+            <div class="flex items-center gap-3 min-w-0">
+              ${buildFlagSvg(lang, "w-11 h-7")}
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">${countryTj}</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">${iso}</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant truncate">${langNative} · ${langTj}</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[22px] shrink-0 ${iconClass}" aria-hidden="true">${iconName}</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function selectLanguage(iso) {
+      selectedIso = iso;
+      try {
+        const code = iso.toLowerCase();
+        if (activeMode === "ui") {
+          localStorage.setItem("zabonomuz_app_lang", code);
+        } else {
+          localStorage.setItem("zabonomuz_target_lang", code);
+          localStorage.setItem("zabonomuz_speech_lang", code);
+        }
+      } catch (e) {}
+      renderActivePreview();
+      renderLanguages();
+    }
+
+    function toggleSwitch(btn) {
+      const checked = btn.getAttribute("aria-checked") === "true";
+      const next = !checked;
+      btn.setAttribute("aria-checked", String(next));
+      const thumb = btn.querySelector("span");
+      if (next) {
+        btn.classList.remove("bg-light-outline-variant");
+        btn.classList.add("bg-light-primary");
+        thumb.classList.remove("translate-x-0", "bg-light-surface-container-lowest");
+        thumb.classList.add("translate-x-5", "bg-light-on-primary");
+      } else {
+        btn.classList.remove("bg-light-primary");
+        btn.classList.add("bg-light-outline-variant");
+        thumb.classList.remove("translate-x-5", "bg-light-on-primary");
+        thumb.classList.add("translate-x-0", "bg-light-surface-container-lowest");
+      }
+    }
+
+    document.getElementById("lang-search-input").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderLanguages();
+    });
+
+    document.querySelectorAll(".region-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeRegion = btn.getAttribute("data-region");
+        document.querySelectorAll(".region-chip").forEach(c => {
+          const isMatch = c === btn;
+          c.setAttribute("aria-pressed", String(isMatch));
+          c.className = isMatch
+            ? "region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change"
+            : "region-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change";
+        });
+        renderLanguages();
+      });
+    });
+
+    document.getElementById("mode-ui-btn").addEventListener("click", () => {
+      activeMode = "ui";
+      document.getElementById("mode-ui-btn").className = "py-2 px-2 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change";
+      document.getElementById("mode-learn-btn").className = "py-2 px-2 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change";
+      renderActivePreview();
+    });
+
+    document.getElementById("mode-learn-btn").addEventListener("click", () => {
+      activeMode = "learn";
+      document.getElementById("mode-learn-btn").className = "py-2 px-2 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change";
+      document.getElementById("mode-ui-btn").className = "py-2 px-2 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change";
+      renderActivePreview();
+    });
+
+    renderActivePreview();
+    renderLanguages();
+  </script>
+
+
+</body></html>

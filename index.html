@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Танзимоти забон</title>
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M3 9.5 12 5l9 4.5-9 4.5L3 9.5Z"/>
+              <path d="M7 12.2v3.3c0 .8 2.2 2.5 5 2.5s5-1.7 5-2.5v-3.3"/>
+            </svg>
+          </div>
+          <div class="brand-copy">
+            <h1 id="page-title">Танзимоти забон</h1>
+            <p class="header-lead" id="header-lead">Забони барномаро аз 224 забон интихоб кунед</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <span class="brand-chip">ЗабонОмӯз</span>
+          <button type="button" class="save-btn save-btn-desktop" id="continue-btn-desktop" disabled>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="m8 12 2.6 2.6L16.5 9"/>
+            </svg>
+            <span id="save-label-desktop">Захира кардан</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <aside class="side-panel">
+        <article class="selected-card" aria-labelledby="active-lang-heading">
+          <div class="selected-top">
+            <div class="selected-copy">
+              <p id="active-lang-heading" class="kicker">Забони интихобшуда</p>
+              <h2 id="active-lang-name">Тоҷикӣ</h2>
+              <p id="active-lang-detail">Тоҷикӣ — Забони асосии барнома</p>
+            </div>
+            <div id="active-flag-preview" class="flag-slot"></div>
+          </div>
+        </article>
+      </aside>
+
+      <section class="lang-panel" aria-labelledby="languages-heading">
+        <div class="lang-toolbar">
+          <div class="lang-heading-row">
+            <h2 id="languages-heading">224 забон</h2>
+            <span id="lang-count-badge" class="count-badge">224 / 224</span>
+          </div>
+          <form class="searchbar" role="search" action="#">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"/>
+              <path d="m16 16 4 4"/>
+            </svg>
+            <label class="visually-hidden" for="language-search" id="search-label">Ҷустуҷӯ</label>
+            <input id="language-search" type="search" autocomplete="off" spellcheck="false" placeholder="Ҷустуҷӯи забон ё код...">
+          </form>
+        </div>
+
+        <div id="region-filters" class="region-filters" role="group" aria-label="Минтақа">
+          <button type="button" class="region-chip is-active" data-region="all" aria-pressed="true">Ҳама</button>
+          <button type="button" class="region-chip" data-region="asia" aria-pressed="false">Осиё</button>
+          <button type="button" class="region-chip" data-region="europe" aria-pressed="false">Аврупо</button>
+          <button type="button" class="region-chip" data-region="americas" aria-pressed="false">Амрико</button>
+          <button type="button" class="region-chip" data-region="africa" aria-pressed="false">Африқо</button>
+          <button type="button" class="region-chip" data-region="oceania" aria-pressed="false">Уқёнусия</button>
+          <button type="button" class="region-chip" data-region="other" aria-pressed="false">Дигар</button>
+        </div>
+
+        <p class="status" id="status-line" role="status"></p>
+        <div class="list" id="all-list" role="listbox" tabindex="0" aria-labelledby="languages-heading"></div>
+        <p class="empty" id="empty-state" hidden>Ягон забон ёфт нашуд. Луғат ё минтақаро тағйир диҳед.</p>
+      </section>
+    </main>
+
+    <footer class="save-bar">
+      <button type="button" class="save-btn" id="continue-btn" disabled>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="m8 12 2.6 2.6L16.5 9"/>
+        </svg>
+        <span id="save-label">Захира кардан</span>
+      </button>
+    </footer>
+  </div>
+
+  <script src="languages.js"></script>
+  <script src="flags.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
